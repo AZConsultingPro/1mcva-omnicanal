@@ -73,6 +73,59 @@ input,textarea{width:100%;padding:.72rem;border:1px solid #abc2b6;border-radius:
 @media print{*{print-color-adjust:exact}body,:root{background:white;font-size:11pt}#head,#steps,footer,button,audio,.toast,.pic span,dialog,.sheet button{display:none!important}main{padding:0}.title{margin:0 0 .6rem}article,.rubric{box-shadow:none;padding:.3rem;border:0}.paper{margin:0;break-after:page;break-inside:avoid}.paper:last-child{break-after:auto}.paper .qr,.pic{display:block!important}.papergrid,.dossier{display:grid;grid-template-columns:1fr 1fr}.papergrid .question,.dossier .question,blockquote{font-size:1.1rem;margin:.5rem 0}.paper .line{margin:.85rem 0}.paper .line p,.line p{margin:0;font-size:1rem}.paper .qr{width:7rem}.paper .qr span{display:none}.line{break-after:avoid}.rubric th,.rubric td{padding:.8rem .42rem}.pic img{height:auto}.sheet textarea{break-inside:avoid}textarea::placeholder{color:transparent} .sheet{margin:0}.sheet .line{margin:.5rem 0}.sheet textarea{margin:.3rem 0;min-height:2rem}.sheet .line b{font-size:.98rem}.sheet h3{font-size:1.05rem}}
 .anchor{color:var(--muted);font-size:.84rem;margin-top:.35rem}.writein{display:none}.monitor{padding:.5rem;margin-bottom:.75rem;border-radius:.75rem;background:#edf2ed}.monitor strong{font-size:1.16rem;margin-right:auto}
 @media print{.writein{display:block;border:1px solid var(--line);border-radius:.7rem;padding:.3rem .9rem;margin-top:1.1rem;line-height:1.55}.anchor{margin-top:.9rem}.rubric td,.rubric th{padding:.83rem .4rem}.rubric .hint,.anchor{font-size:.92rem}.legend{margin-block:1.1rem}.rubric{padding:0}.title .kicker{margin-bottom:.55rem}}
+
+/* Présentation et exemples */
+.launchGuide{margin-top:.95rem}.launchGuide button{border:0;padding:.48rem 1rem;min-height:2.32rem}
+.tour-strip{gap:.65rem}.tour-strip nav{gap:.22rem}.tour-strip nav button{min-height:2.4rem;padding-inline:.77rem}
+.tour-title{margin:0 0 1rem;gap:.45rem}.tour-title>div:first-child{min-width:min(100%,360px);flex:1}
+.tour-title h2{font-size:clamp(1.55rem,2.18vw,2.42rem);line-height:1.13}
+.tour-title .kicker{margin-bottom:.28rem}.counter{font-size:.87rem;font-weight:bold;color:var(--muted);margin:0 .2rem}
+.mission-cover{display:flex;position:relative;overflow:hidden;background:var(--deep);color:#fff;border-radius:1.2rem}
+.mission-cover>div:first-child{width:63%;padding:1.6rem 2rem;z-index:1}.mission-cover .band{left:64%}.mission-cover .band img{width:33.33%}.mission-cover .band img:last-child{display:none}
+.mission-cover .kicker,.darkGuide .kicker{color:var(--lime)}.mission-cover h2{font-size:clamp(1.6rem,2.35vw,2.55rem);max-width:32ch}.mission-cover p{font-size:1.13rem;line-height:1.4;margin-bottom:0;max-width:62ch}.mission-cover p b{color:var(--lime)}
+.triptych,.example-marks,.roles{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1rem;margin-top:1rem}
+.triptych article{padding:1.25rem 1.45rem}.triptych span,.roles span{display:inline-grid;place-items:center;background:var(--lime);font-weight:bold;font-size:1rem;border-radius:.65rem;width:2.15rem;height:2.15rem;margin-right:.65rem}.triptych h3{display:inline;font-size:1.25rem}.triptych p,.roles p,.advice p,.contrast p{font-size:1.065rem;line-height:1.4;margin:.55rem 0 0}
+.schedule{display:grid;grid-template-columns:repeat(7,1fr);margin:1rem 0 0;gap:.4rem}
+.schedule button{flex-direction:column;align-items:flex-start;background:#e6ede5;border:0;gap:.22rem;font-size:.95rem}
+.schedule b{color:var(--green);font-size:1rem}.guide .tour-two{grid-template-columns:1fr minmax(240px,27%)}.darkGuide{background:var(--deep);color:white;text-align:center}.darkGuide p{margin:.65rem 0}.darkGuide .qr{max-width:min(100%,35vh)}
+.tourpad{display:grid;align-content:space-evenly}.tourpad .line{margin:.65rem 0}.guide h3{font-size:1.28rem}.guide .line p{font-size:1.1rem}
+.showcase{padding:0;overflow:hidden}.showcase blockquote{margin:0;border-radius:0;font-size:1.25rem;background:#fff;padding:1.2rem 1.5rem}.bookshop{display:block;width:100%;height:auto;max-height:46vh;background:#153b32}
+.evidence{padding:0;margin:1.2rem 0;list-style:none;counter-reset:idx}.evidence li{display:flex;align-items:center;margin:.9rem 0;gap:.8rem;font-size:1.18rem;line-height:1.36;counter-increment:idx}.evidence li:before{content:counter(idx);display:inline-grid;flex:none;place-items:center;background:var(--lime);font-size:1.05rem;font-weight:bold;width:2.12rem;height:2.12rem;border-radius:50%}
+.advice{background:#edf4e6;padding:1.1rem 1.35rem;border-radius:.95rem}.advice b{color:var(--green);font-size:1.1rem}.pathway .pathhead,.pathway article{display:grid;grid-template-columns:1fr 1fr 1fr;gap:2.45rem;padding:1.28rem 1.5rem;align-items:center}
+.pathway .pathhead{padding-block:.75rem;color:var(--green);font-size:1.05rem}.pathway small{display:none}.pathway article{margin-bottom:.7rem;font-size:1.22rem;line-height:1.4}.pathway article div:first-child{font-weight:bold}.pathway article div{position:relative}.pathway article div+div:before{content:"→";position:absolute;left:-2.2rem;top:50%;transform:translateY(-50%);color:var(--green);font-size:1.6rem}
+.contrast{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1.1rem}.contrast article{background:#e5efdc;border:none}.contrast article+article{background:var(--deep);color:white}.contrast article+article .kicker{color:var(--lime)}
+.roles{grid-template-columns:repeat(var(--voices),1fr);margin:1.1rem 0}.roles>div{background:var(--paper);padding:1.2rem;border-radius:.95rem}.roles span{margin-bottom:1rem}.prepare .advice{background:#e1f3db}
+.speak{grid-template-columns:1.6fr 1fr}.speak blockquote,.debrief blockquote{font-size:clamp(1.15rem,1.53vw,1.66rem);line-height:1.42;padding:1.4rem}.speak article p,.debrief article>p{font-size:1.14rem}.darkGuide label,.darkGuide small{color:white}.darkGuide select,.darkGuide button:not(.qr){color:var(--ink)}.darkGuide label{margin:1.6rem 0 .6rem}.darkGuide .note{font-size:.92rem;color:#c4dfd1}.darkGuide .row{justify-content:center;gap:.55rem}
+.bigtime{font-size:clamp(3.2rem,4.7vw,5.6rem);color:var(--lime);line-height:1.3;letter-spacing:-.055em;font-weight:730}.bigtime small{font-size:1.7rem;letter-spacing:-.025em}.speak aside,.example-marks aside{display:flex;flex-direction:column;justify-content:center;align-items:center}
+.example-marks{grid-template-columns:1fr 1fr .95fr}.sampleRow{padding:.51rem 0;border-bottom:1px solid var(--line);margin:.1rem 0;gap:.28rem}.sampleRow label{margin:0;font-size:1rem;max-width:70%;color:var(--ink)}.sampleRow select{min-height:2.36rem;padding:.32rem .62rem;background:#f1f5ed}.example-marks .badge{font-size:1.1rem}.example-marks article:nth-child(2) .badge{background:#e8edf8}.example-marks article:nth-child(2) .sampleRow:last-child select{background:var(--orange)}.example-marks aside p{margin-bottom:1.55rem}.demofoot{margin-top:.8rem}
+.openCases{margin-top:.5rem;gap:.7rem}.openCases article{grid-template-columns:28% auto}.openCases section{padding:.8rem}.openCases h3{margin:0 0 .45rem .45rem}.openCases button{width:100%;justify-content:flex-start;text-align:left;border:none;padding:.25rem .4rem;min-height:2.13rem;gap:.65rem}.openCases button b{color:var(--green);background:var(--mint);border-radius:.3rem;padding:.12rem .32rem}
+.formview .line{margin:.75rem 0}.formview .line p{margin:.18rem 0}.formview .line h3{font-size:1.13rem}
+@media(min-width:1051px) and (max-width:1290px){.tour-strip nav button{padding-inline:.47rem}.tour-strip .primary{padding-inline:.56rem}.tools{gap:.15rem}.tools button{padding-inline:.58rem}}
+@media(max-height:820px) and (min-width:1051px){
+ .mission-cover>div:first-child{padding:1.15rem 1.5rem}
+ .mission-cover h2{font-size:1.85rem}.mission-cover p{font-size:1.12rem}.triptych article{padding:1rem 1.17rem}
+ .tour-title{margin-bottom:.8rem}.tour-title h2{font-size:1.82rem}
+ .triptych,.schedule{margin-top:.82rem}.example-marks article{padding:1.15rem}.sampleRow{padding:.35rem 0}
+ .guide .rubric th,.guide .rubric td{padding:.35rem .58rem}
+ .launchGuide{margin-top:.65rem}.launchGuide button{min-height:2.1rem;padding:.35rem .8rem}
+ .openCases button{min-height:2.05rem}
+}
+@media(max-width:1110px){.tour-strip nav button{font-size:.84rem;padding:.4rem}.tour-strip .primary{padding:.4rem .6rem}.tour-strip{flex-wrap:wrap;justify-content:space-between}.tools{gap:.2rem}.tools button{padding-inline:.5rem}#head{flex-wrap:wrap}.roles{grid-template-columns:repeat(2,1fr)}.openCases article{display:grid;grid-template-columns:25% auto}.openCases img{height:100%}.sampleRow label{max-width:62%}.tour-title h2{font-size:1.55rem}}
+@media(max-width:850px){
+ .triptych,.example-marks,.contrast,.guide-case,.speak,.debrief,.guide .tour-two{grid-template-columns:1fr}.schedule{grid-template-columns:repeat(4,1fr)}
+ .mission-cover .band{left:69%}.mission-cover .band img{width:50%}.mission-cover>div:first-child{width:68%;padding:1.2rem}.mission-cover h2{font-size:1.55rem}.openCases{grid-template-columns:1fr}.openCases button{min-height:2.45rem}.pagers{gap:.3rem}.tour-title{align-items:flex-start}.pathway article,.pathway .pathhead{font-size:1.04rem;gap:2rem;padding:1rem}.pathway article div+div:before{left:-1.85rem}
+}
+@media(max-width:640px){
+ .guide .tour-title>div:first-child{min-width:100%}.tour-title .pagers{width:100%;justify-content:space-between;gap:.3rem}
+ .tour-strip nav{grid-template-columns:repeat(3,1fr)}.tour-strip nav button{padding:.26rem .1rem;min-height:2rem}.tour-strip{justify-content:center;gap:.27rem}.tour-strip .primary{width:100%;min-height:2.18rem}
+ .mission-cover{display:block}.mission-cover>div:first-child{width:100%}.mission-cover .band{height:6.5rem}.mission-cover .band img{width:33.3%}
+ .schedule{grid-template-columns:repeat(2,1fr)}.schedule button{align-items:center}
+ .roles{grid-template-columns:1fr}.roles span{margin-bottom:.45rem}.pathway .pathhead,.pathway article div+div:before{display:none}.pathway small{display:block;color:var(--green);font-weight:bold;font-size:.82rem}.pathway article{grid-template-columns:1fr;gap:.67rem}
+ .openCases article{grid-template-columns:22% auto}.openCases section{padding:.65rem}.openCases button{text-align:left;font-size:.91rem;padding:.24rem;gap:.4rem}
+ .pagers button{font-size:.88rem;padding:.5rem .55rem}.guide .tour-title h2{font-size:1.43rem}.demofoot{font-size:.91rem}.guide .triptych p{font-size:1.05rem}
+}
+@media print{.tour-title .pagers,.launchGuide,.schedule,.demofoot{display:none!important}.guide .tour-title h2{font-size:1.9rem}.guide .tour-title{margin-bottom:1.1rem}.guide .rubric td,.guide .rubric th{padding:.68rem .4rem}}
+
 </style></head>
 <body><header id="head"></header><div id="steps"></div><main id="main"></main><footer id="foot"></footer>
 <dialog id="dialog"></dialog><div class="toast" id="toast" role="status"></div>
@@ -113,7 +166,7 @@ const criteria=[
 ['Analyse fine',4,'1 pt par lien justifié entre indice et ressenti, ressenti et comportement, choix et cible, difficulté et solution.'],
 ['Forme',2,'1 pt pour un plan clair et 1 pt pour une recommandation finale dans le temps imparti.'],
 ['Prise de parole',3,'1 pt par qualité observable. Voix audible, débit intelligible, regard vers le public sans lecture continue.'],
-['Vocabulaire et registre',3,'3 vocabulaire métier précis • 2 registre correct, quelques maladresses • 1 au moins deux expressions familières ou tics gênants • 0 propos vulgaires ou déplacés.'],
+['Vocabulaire et registre',3,'3 pts pour un vocabulaire métier précis • 2 pts pour un registre correct avec quelques maladresses • 1 pt en cas de familiarités ou de tics gênants répétés au moins deux fois • 0 pt en cas de propos vulgaires ou déplacés.'],
 ['Coopération',2,'1 pt pour une contribution utile à la préparation et 1 pt pour l’écoute et le partage de la parole.'],
 ['Attitude professionnelle',2,'1 pt pour le respect des consignes et 1 pt pour une posture attentive et respectueuse pendant les autres passages.'],
 ['Tenue professionnelle',3,'+0 sans tenue • +1,5 tenue partielle • +3 tenue complète, y compris la tenue de lutin convenue. Note plafonnée à 20.']
@@ -164,11 +217,18 @@ function persist(){if(projected||learner)return;try{localStorage.setItem(disk,JS
 function sendBoard(payload){
  if(win&&!win.closed)win.postMessage(payload,location.protocol==='file:'?'*':location.origin)
 }
-function cast(){if(!win||win.closed)return;const {marks,common,feedback,...clean}=S;win.postMessage({tag:'defi-board',data:clean,view,pick,mode},location.protocol=='file:'?'*':location.origin)}
+function cast(){if(!win||win.closed)return;const {marks,common,feedback,...clean}=S;win.postMessage({tag:'defi-board',data:clean,view,pick,mode,tour},location.protocol=='file:'?'*':location.origin)}
 window.addEventListener('message',e=>{
  if(location.protocol!=='file:'&&e.origin!==location.origin)return;
- if(projected&&window.opener===e.source&&e.data?.tag==='defi-board'){S=e.data.data;view=e.data.view;pick=e.data.pick;mode=e.data.mode;render()}
+ if(projected&&window.opener===e.source&&e.data?.tag==='defi-board'){S=e.data.data;view=e.data.view;pick=e.data.pick;mode=e.data.mode;tour=e.data.tour||null;render();if(tour)scrollTo(0,0)}
  else if(!projected&&win&&e.source===win&&e.data?.tag==='defi-ready')cast();
+ else if(!projected&&win&&e.source===win&&e.data?.tag==='defi-navigate'&&typeof e.data.action==='string'){
+  const action=e.data.action;
+  if(spin)return;
+  if(!tour&&action!=='browse'&&!/^lesson:[0-8]$/.test(action))return;
+  if(action.startsWith('mark:')||action.startsWith('count:'))adjustExample(action);
+  else tourControl(action)
+ }
 });
 function modal(title,html,wide=false){
  const d=$('#dialog');d.className=wide?'wide':'';
@@ -212,7 +272,7 @@ function timer(){
  return `<div class="timer"><b id="time">${mm(left())}</b>${projected?'':tool('tick','Démarrer ou suspendre',S.end?'pause':'play','lime').replace('<button','<button id="run"')+tool('reset','Recommencer cette phase','reset')+btn('more','+1 min','minute')}</div>`;
 }
 function go(k,i=0,start=false){
- if(!ready()&&k!==0)return;
+ if(!ready()&&k!==0){openTour(k);render();scrollTo(0,0);return}
  S.stage=k;S.oral=i;S.elapsed=S.timeAdj=S.end=0;pick=i;view='stage';
  if(start)S.end=Date.now()+budget()*1000;
  render();window.scrollTo(0,0);
@@ -245,7 +305,7 @@ function wheel(){
  }
  return `<div class="wheel"><svg viewBox="0 0 320 320" id="disc" aria-label="Roulette des élèves présents"><circle cx="160" cy="160" r="155" fill="#cfe89e"/>${w}</svg><b>${list.length}<small>${list.length===1?'présent':'présents'}</small></b></div>`
 }
-function hero(){return `<div class="hero"><div><div class="kicker">1MCVA &nbsp; / &nbsp; Vente &nbsp; • &nbsp; 55 min</div><h1>Le Défi des experts<br><em>en merchandising</em></h1></div>${band}</div>`}
+function hero(){return `<div class="hero"><div><div class="kicker">1MCVA &nbsp; / &nbsp; Vente &nbsp; • &nbsp; 55 min</div><h1>Le Défi des experts<br><em>en merchandising</em></h1><div class="launchGuide">${btn('lesson:0','Présenter le défi','lime','play')}</div></div>${band}</div>`}
 function welcome(){
  return `${hero()}<div class="cols landing"><article><div class="kicker">Élèves</div><h2>Votre équipe a un code ?</h2><p>Ouvrez votre dossier pour observer le magasin, écouter son ambiance et préparer votre recommandation.</p>${btn('enter','Accéder aux missions','primary','arrow')}</article><article><div class="kicker">Enseignant</div><h2>Préparer le tirage</h2><p>Importez les prénoms de la classe ou essayez la séance avec 16 participants numérotés.</p><div class="row">${btn('roster','Charger ma classe','primary','team')}${btn('demo','Essayer')}</div></article></div>${overview()}`
 }
@@ -321,7 +381,7 @@ function worksheet(t){
 }
 function readAnswer(k){try{return localStorage.getItem('defi.carnet.'+k)||''}catch{return ''}}
 function landing(){
- return `<div class="intro"><div class="kicker">Le Défi des experts en merchandising</div><h1>Quel est votre code ?</h1><p>Choisissez le code affiché au tableau pour ouvrir votre dossier.</p></div>
+ return `<div class="intro"><div class="kicker">Le Défi des experts en merchandising</div><h1>Quel est votre code ?</h1><p>Choisissez le code affiché au tableau. Relevez trois indices, expliquez deux effets possibles et défendez une amélioration à l’oral. Chacun prend la parole.</p>${btn('lesson:0','Consignes et notation','primary','book')}</div>
  <div class="catalog">${shops.map(s=>`<article>${photo(s)}<section><h2>${s[0]}</h2><div class="row">${tasks.filter(t=>t.shop===s).map(t=>btn('student:'+t.code,t.code,'codebtn')).join('')}</div></section></article>`).join('')}</div>`
 }
 function oral(){
@@ -333,9 +393,9 @@ function finish(){
  let t=task(pick);
  return title('Mise en commun • '+t.shop[0],'Quelle décision retenir ?',btn('new','Nouvelle séance','subtle','reset'))+teamNav()+`<div class="cols dossier">${scene(t)}<article><h3>Équipe ${pick+1} · ${t.title}</h3><p>${t.question}</p><details class="correction" id="solution"><summary>Afficher une piste de correction</summary><p>${t.shop[5]}</p><p><strong>Une action possible. </strong>${t.key}</p></details><p class="hint">D’autres solutions sont recevables si elles s’appuient sur des indices précis.</p></article></div>`
 }
-function rubric(){
+function rubric(embedded=false){
  let rows=criteria.map(([n,v,c],i)=>`<tr class="r${i}"><th>${n}</th><td>${c}</td><td>${i===7?'+':''}${v}</td></tr>`).join('');
- return title('1MCVA • Grille d’évaluation de la séance','Les critères de réussite',btn('print','Imprimer','subtle','print')+btn('back','Retour','primary'))+
+ return (embedded?'':title('1MCVA • Grille d’évaluation de la séance','Les critères de réussite',btn('lesson:8','Simuler une note','','grid')+btn('print','Imprimer','subtle','print')+btn('back','Retour','primary')))+
  `<article class="rubric"><div class="row legend"><strong>Équipe /10</strong><strong>Élève /10</strong><strong>Bonus individuel +3</strong></div><table><thead><tr><th>Critère</th><th>Ce que l’on évalue</th><th>Points</th></tr></thead><tbody>${rows}</tbody></table><div class="hint">Une hésitation isolée ne coûte aucun point. Un même écart de langage compte une seule fois, dans le registre.</div><div class="anchor">Compétence visée • Rendre l’unité commerciale attractive et fonctionnelle. <a href="https://www.francecompetences.fr/recherche/RNCP/38399/" target="_blank" rel="noopener noreferrer">Bac pro MCV, option A, bloc 4 ↗</a></div><div class="writein"><p>Équipe ____________________ &nbsp; Élève ____________________ &nbsp; Mission ______</p><p>Équipe ____ /10 &nbsp; Individuel ____ /10 &nbsp; Tenue +____ &nbsp; Note finale ____ /20</p><p>Un point fort _______________________________________________________</p><p>Un axe de progrès _________________________________________________</p></div></article>`
 }
 function correction(){return `<div class="lex">${terms.map(t=>`<div><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join('')}</div>`}
@@ -384,15 +444,19 @@ function printMissions(){
 }
 function render(){
  if(projected&&$('#dialog').open)closeBox();
- if(projected){if(!S.rows.length){$('#main').innerHTML='En attente de la séance…';return}}
- else if(!learner){persist();cast()}
+ if(projected){if(!S.rows.length&&!tour){$('#main').innerHTML='En attente de la séance…';return}}
+ else if(!learner){if(!tour)persist();cast()}
  let student=learner||mode==='student',stage=mode==='board'&&!student,top='';
- if(!projected){
- top=btn('rubric','Grille /20',view==='rubric'?'sel':'subtle','grid')+btn('lex','Lexique','subtle','book');
- if(stage)top+=tool('qr','Accès aux missions','qr','subtle')+tool('project','Ouvrir la projection sans notes','screen','subtle')+(ready()?btn('private','Évaluer','dark','lock'):'');
+ if(!projected||tour){
+ top=btn('lesson:0',student?'Consignes':'Présentation',tour?.page===0&&tour?.tab==='slide'?'sel':'subtle','play');
+ if(!student)top+=btn('browse','Missions',tour&&tour.tab!=='slide'?'sel':'subtle','book');
+ if(!tour)top+=btn('rubric','Grille /20',view==='rubric'?'sel':'subtle','grid');
+ top+=btn('lex','Lexique','subtle',tour?'book':'');
+ if(stage&&!projected)top+=tool('qr','Accès aux missions','qr','subtle')+tool('project','Ouvrir la projection sans notes','screen','subtle')+(ready()&&!tour?btn('private','Évaluer','dark','lock'):'');
  }
  $('#head').innerHTML=logo+`<div class="row tools">${top}${tool('full','Plein écran','expand','subtle')}</div>`;
- $('#steps').innerHTML=!stage?'':`<div class="strip"><nav>${phases.map(([p,t],i)=>btn('step:'+i,`<span>${i+1}</span>${p}`,S.stage===i?'active':'','',(!ready()&&i)?'disabled':'')).join('')}</nav>${timer()}</div>`;
+ if(tour){displayTour();return}
+ $('#steps').innerHTML=!stage?'':`<div class="strip"><nav>${phases.map(([p,t],i)=>btn('step:'+i,`<span>${i+1}</span>${p}`,S.stage===i?'active':'','',(!ready()&&i)?'title="Voir cette étape avant le tirage"':'')).join('')}</nav>${timer()}</div>`;
  let m=view==='rubric'?rubric():student?(tasks.find(t=>t.code===location.hash.slice(1))?dossier(tasks.find(t=>t.code===location.hash.slice(1)),true):landing()):mode==='welcome'?welcome():view==='board'?board():view==='printM'?printMissions():view==='detail'?dossier(task(pick)):slide();
  $('#main').innerHTML=m;
  if(ready()&&!projected&&view==='stage'&&S.stage===5&&document.querySelector('#monitor'))clock();
@@ -412,7 +476,7 @@ function teacher(){
  modal('Avant d’afficher les notes',`<p>Les évaluations vont apparaître sur cet écran. Coupe la projection ou utilise un bureau étendu et déplace la fenêtre « Projection » sur le tableau.</p><div class="row">${btn('project','Ouvrir la projection','','screen')}${btn('teacher','Mon écran est privé','primary','lock')}</div>`)
 }
 function route(code){closeBox();if(location.hash==='#'+code){view='stage';render()}else location.hash=code}
-window.addEventListener('hashchange',()=>{if(projected)return;if(learner&&!/^#(equipe|[A-D][1-5])$/.test(location.hash)||!learner&&location.hash){location.reload();return}view='stage';render();scrollTo(0,0)});
+window.addEventListener('hashchange',()=>{if(projected)return;tour=null;if(learner&&!/^#(equipe|[A-D][1-5])$/.test(location.hash)||!learner&&location.hash){location.reload();return}view='stage';render();scrollTo(0,0)});
 window.addEventListener('message',e=>{if(projected&&e.source===opener&&e.data?.tag==='defi-spin'&&$('#disc')){$('#disc').style.transition='transform 2.4s ease-out';$('#disc').style.transform='rotate(1560deg)'}});
 function rosterReset(force=false){
  if(!force&&ready()){
@@ -424,7 +488,16 @@ document.addEventListener('click',async ev=>{
  const b=ev.target.closest('[data-a]');if(!b||spin)return;
  const [a,arg]=b.dataset.a.split(':'),i=Number(arg),t=tasks.find(t=>t.code===arg);
  if(a==='full'){try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{say('Le plein écran est indisponible dans cette fenêtre.')}return}
- if(projected){if(a==='zoom')modal(t.shop[0],`<div class="zoom">${photo(t.shop)}</div>`,true);if(a==='close')closeBox();return}
+ if(projected){
+  if(a==='zoom')modal(t.shop[0],`<div class="zoom">${photo(t.shop)}</div>`,true);
+  else if(a==='close')closeBox();
+  else if(a==='lex')modal('Les mots du métier',correction(),true);
+  else if(a==='qr')modal('Accès aux missions',`<div class="center"><img class="bigqr" src="${qr}" alt="Accès équipes"></div>`);
+  else if(tour||a==='lesson'||a==='browse')askTour(b.dataset.a);
+  else if(a==='step'&&!ready()&&i)askTour('lesson:'+i);
+  return
+ }
+ if(tourControl(b.dataset.a))return;
  switch(a){
  case 'close':closeBox();return;
  case 'home':mode=S.rows.length?'board':'welcome';view='stage';break;
@@ -432,7 +505,7 @@ document.addEventListener('click',async ev=>{
  case 'student':route(arg);return;
  case 'print':document.querySelectorAll('textarea').forEach(t=>{t.style.height='auto';t.style.height=t.scrollHeight+6+'px'});window.print();return;
  case 'printM':view='printM';break;
- case 'info':modal('Une séance de 55 minutes',overview()+`<p>Choisis P1, P2 ou la classe entière. Décoche les absents, règle le nombre d’équipes et lance le tirage. Les équipes comptent de 2 à 4 élèves.</p><p>Le bouton de lecture lance le temps de l’étape affichée. Choisis une étape pour l’afficher. La flèche circulaire rétablit la durée prévue. Les 15 minutes d’oral sont partagées entre les équipes, transitions comprises.</p><p>En bureau étendu, place la deuxième fenêtre sur le tableau. La première sert à saisir les notes. Ne duplique pas l’écran pendant la saisie.</p><p>Les notes restent dans ce navigateur. Exporte le CSV, puis utilise « Nouvelle séance » pour les effacer. Le bouton « Réinitialiser la classe » efface les données locales de la séance et rétablit les prénoms des 1MCVA.</p><div class="row">${btn('project','Ouvrir la projection','','screen')}${btn('forget','Réinitialiser la classe','subtle')}</div>`);return;
+ case 'info':modal('Une séance de 55 minutes',overview()+`<p>Clique sur « Présenter le défi » pour expliquer la séance. Utilise les flèches du clavier ou touche les rubriques pour passer de l’une à l’autre. « Missions » ouvre les 20 dossiers, sans tirage. Les exemples de notes sont fictifs.</p><p>Choisis P1, P2 ou la classe entière. Décoche les absents, règle le nombre d’équipes et lance le tirage. Les équipes comptent de 2 à 4 élèves.</p><p>Le bouton de lecture lance le temps de l’étape affichée. Choisis une étape pour l’afficher. La flèche circulaire rétablit la durée prévue. Les 15 minutes d’oral sont partagées entre les équipes, transitions comprises.</p><p>En bureau étendu, place la deuxième fenêtre sur le tableau. La première sert à saisir les notes. Ne duplique pas l’écran pendant la saisie.</p><p>Les notes restent dans ce navigateur. Exporte le CSV, puis utilise « Nouvelle séance » pour les effacer. Le bouton « Réinitialiser la classe » efface les données locales de la séance et rétablit les prénoms des 1MCVA.</p><div class="row">${btn('project','Ouvrir la projection','','screen')}${btn('forget','Réinitialiser la classe','subtle')}</div>`);return;
  case 'forget':confirmAct('Retirer les données locales','Les modifications de la liste, les équipes et les notes seront effacées de ce navigateur. La liste initiale des 1MCVA sera rétablie.','wipe','Effacer');return;
  case 'wipe':try{localStorage.removeItem(disk)}catch{}S=fresh(preset);rosterReset(true);if(win&&!win.closed)win.close();return;
  case 'roster':if(!ready())roster();return;
@@ -499,6 +572,186 @@ document.addEventListener('input',e=>{
 });
 document.addEventListener('toggle',e=>{if(e.target.id==='solution'&&!projected&&win&&!win.closed)win.postMessage({tag:'defi-answer',open:e.target.open},location.protocol=='file:'?'*':location.origin)},true);
 window.addEventListener('message',e=>{if(projected&&e.source===opener&&e.data?.tag==='defi-answer'&&$('#solution'))$('#solution').open=e.data.open});
+// Parcours de présentation indépendant de l'appel, des équipes et des notes.
+let tour=null;
+const chapters=['Le défi','Mission','Observation','Analyse fine','Préparation','Oraux','Bilan','Grille /20','Calcul de la note'];
+const resumeLabel=()=>learner?(location.hash==='#equipe'?'Choisir ma mission':'Ma mission'):ready()?'Reprendre la séance':'Passer à l’appel';
+function openTour(page=0){
+ if(!tour){
+  const count=ready()?S.teams.length:groups()||4;
+  const paused=!!S.end;
+  if(paused){S.elapsed=budget()-left();S.end=0;persist()}
+  tour={page:0,tab:'slide',count,people:Math.min(4,Math.max(2,Math.ceil(total()/count)||4)),marks:[3,3,2,2,2,2,1,1.5],sample:0,paused};
+ }
+ tour.tab='slide';tour.page=page;
+}
+function leaveTour(teams=false){
+ const paused=tour?.paused;
+ if(!learner&&!projected&&location.hash==='#presentation'){try{history.replaceState(null,'',location.href.split('#')[0])}catch{}}
+ tour=null;
+ if(teams&&!learner){view=ready()?'board':'stage';if(!ready())mode='board'}
+ if(paused)say('Chronomètre en pause. Appuie sur lecture pour le reprendre.');
+}
+function tourActions(n){
+ const before=n?btn('lesson:'+(n-1),'Précédent','subtle'):'';
+ const next=n===8?btn('exitTour',resumeLabel(),'primary','arrow'):btn('lesson:'+(n+1),chapters[n+1],'primary','arrow');
+ return `<div class="row pagers">${before}<span class="counter">${n+1} / 9</span>${next}</div>`
+}
+function tourTitle(k,h){return `<div class="row spread tour-title"><div><div class="kicker">${k}</div><h2>${h}</h2></div>${tourActions(tour.page)}</div>`}
+function introSlide(){
+ return tourTitle('1MCVA • Facteurs d’ambiance • 55 minutes','Comment aider un client à se décider ?')+
+ `<div class="mission-cover"><div><div class="kicker">Le Défi des experts en merchandising</div><h2>La direction du magasin vous demande conseil.</h2><p>Un client hésite. À partir de sa demande, d’une photo et d’un extrait sonore, expliquez ce qui facilite ou freine son achat. Défendez <b>une amélioration concrète</b> à l’oral.</p></div>${band}</div>
+ <div class="triptych">
+ <article><span>01</span><h3>En équipe</h3><p>Le tirage au sort forme des équipes de 2 à 4 élèves. Sur un ordinateur, ouvrez la mission qui porte votre code.</p></article>
+ <article><span>02</span><h3>Sur votre fiche</h3><p>Notez 3 indices précis. Expliquez 2 effets possibles sur le client et proposez 1 changement justifié.</p></article>
+ <article><span>03</span><h3>À l’oral</h3><p>Chaque membre prend la parole. 10 points sont collectifs et 10 individuels. La tenue peut ajouter jusqu’à 3 points. La note reste plafonnée à 20.</p></article>
+ </div>
+ <div class="schedule">${phases.map(([n,d],i)=>btn(i?'lesson:'+i:(learner?'lesson:1':'goTeams'),`<b>${d} min</b>${n}`)).join('')}</div>`
+}
+function missionSlide(){
+ return tourTitle('Mission • 5 min','Du tirage à votre dossier')+`<div class="cols tour-two"><article class="tourpad">
+ ${line(['','Repérez votre équipe et son code.','Rejoignez vos partenaires. Le code affiché à côté de votre enseigne vous indique le dossier à ouvrir.'],0)}
+ ${line(['','Ouvrez le dossier sur un ordinateur.','Scannez le QR code ou ouvrez le lien des missions. Choisissez votre code, lisez le témoignage et reformulez la question du magasin.'],1)}
+ ${line(['','Préparez une réponse commune.','Complétez la trame avec des mots-clés. Répartissez les prises de parole. Votre prestation orale sera évaluée. Aucun diaporama à créer.'],2)}
+ </article><aside class="darkGuide">${qrBox()}<p>Un code par équipe • 20 missions</p>${btn('browse','Parcourir les missions','','book')}</aside></div>`
+}
+function shelf(){
+ let cols=['#738579','#bf8562','#d2ab67','#62817b','#855642','#e3c9a3','#7c9b93','#b69080'];
+ const stack=(x,y,n)=>Array.from({length:n},(_,i)=>{const h=35+(i*19+y)%29;return `<rect x="${x+i*13}" y="${y-h}" width="11.5" height="${h}" rx="1" fill="${cols[(i*3+y)%8]}"/><path d="M${x+i*13+2} ${y-h+7}h7" stroke="#f8e9ba" stroke-width="2"/>`}).join('');
+ return `<svg class="bookshop" viewBox="0 0 640 385" role="img" aria-label="Librairie du Parc. Un roman orange est éclairé de face au centre d’une table marquée Nouveautés, près de piles de livres verts et bleus.">
+ <defs><linearGradient id="warm" x2="0" y2="1"><stop stop-color="#fffadf" stop-opacity=".85"/><stop offset="1" stop-color="#ffdeb4" stop-opacity=".12"/></linearGradient><linearGradient id="wall"><stop stop-color="#a37658"/><stop offset=".5" stop-color="#f6dbaf"/><stop offset="1" stop-color="#9d7050"/></linearGradient></defs>
+ <rect width="640" height="385" fill="url(#wall)"/><rect width="640" height="53" fill="#16382e"/>
+ <text x="320" y="34" fill="#f3e7c2" font-family="Georgia,serif" font-size="21" letter-spacing="3" text-anchor="middle">LIBRAIRIE DU PARC</text>
+ ${[0,470].map(x=>`<rect x="${x}" y="54" width="170" height="330" fill="#4a372d"/>${[132,211,290,370].map(y=>stack(x+8,y,12)+`<rect x="${x}" y="${y}" width="170" height="10" fill="#805134"/>`).join('')}`).join('')}
+ <path fill="url(#warm)" d="M297 72H343L485 302H165Z"/><path fill="#224437" d="M302 52h36l13 24h-62z"/><path stroke="#f9edbd" stroke-width="5" d="M293 77h54"/>
+ <path d="M102 261H538L616 307H24Z" fill="#f6d5aa"/><path d="M24 307H616V385H24Z" fill="#966041"/><path d="M24 307H616" stroke="#74462c" stroke-width="9"/>
+ <ellipse cx="333" cy="280" rx="87" ry="9" fill="#bb8661"/>
+ <rect x="269" y="120" width="110" height="160" fill="#9c3921"/><rect x="263" y="120" width="110" height="160" fill="#ec5c23"/><circle cx="318" cy="212" r="31" fill="#ffb452"/>
+ <text x="318" y="155" font-size="23" font-family="Georgia,serif" fill="#fff5df" text-anchor="middle">MINUIT</text>
+ <path fill="#2f3733" d="M264 263v-31h20v11h16v-24h12v13h14v-30h12v38h13v-9h22v32Z"/>
+ ${[104,415].map((x,i)=>[0,1,2,3].map(j=>`<g transform="translate(${x+3*(j%2)} ${274-j*18})"><rect width="118" height="17" rx="2" fill="${i?'#405d71':'#507661'}"/><rect x="9" y="3" width="109" height="11" fill="#fff1d2"/></g>`).join('')).join('')}
+ <rect x="180" y="319" width="280" height="51" rx="3" fill="#f6e8cd"/><text x="320" y="352" text-anchor="middle" fill="#3c3727" font-size="23" font-weight="bold" letter-spacing="2">NOUVEAUTÉS</text></svg>`;
+}
+function observed(){
+ return tourTitle('Observation • 10 min • Exemple hors tirage','Que pouvez-vous montrer du doigt ?')+
+ `<div class="cols guide-case"><article class="showcase">${shelf()}<blockquote>« J’aimerais offrir un roman policier. J’ai repéré ce livre orange, mais est-ce un polar ? »</blockquote></article>
+ <article><div class="kicker">Librairie du Parc • Exemple fictif</div><h3>Trois faits observables</h3><ol class="evidence"><li>Le livre orange est présenté de face, au centre de la table.</li><li>Une lampe éclaire cette couverture.</li><li>Le panneau indique « Nouveautés », sans préciser le genre littéraire.</li></ol><div class="advice"><b>Dans votre mission</b><p>Identifiez le besoin, la cible et l’image que le magasin veut donner. Relevez trois indices sur la photo et dans l’extrait sonore. Décrivez le rythme et le style de la musique. Le volume réel en magasin reste inconnu.</p></div></article></div>`
+}
+function analyse(){
+ return tourTitle('Analyse fine • 10 min • Librairie du Parc','Que changent ces indices pour le client ?')+
+ `<div class="pathway"><div class="pathhead"><b>Indice observé</b><b>Ressenti possible</b><b>Comportement possible</b></div>
+ ${[['Couverture orange éclairée de face','Le livre peut éveiller sa curiosité.','Le client pourrait s’approcher et le feuilleter.'],['Seul le mot « Nouveautés » apparaît.','Le client peut douter du genre du livre.','Il risque de le reposer ou de demander conseil.']].map(a=>`<article>${a.map((v,i)=>`<div><small>${['Indice','Ressenti','Comportement'][i]}</small>${v}</div>`).join('')}</article>`).join('')}</div>
+ <div class="contrast"><article><div class="kicker">Pourquoi ce choix ?</div><h3>Attirer le regard ne suffit pas.</h3><p>Le client cherche un cadeau précis. La lumière met un titre en valeur, mais le panneau ne l’aide pas à savoir si ce livre convient.</p></article><article><div class="kicker">Une action vérifiable</div><h3>Ajouter un repère de genre.</h3><p>Après vérification, placer « Roman policier » près du livre. Comparer le temps mis pour repérer un polar avec et sans cette indication.</p></article></div>`
+}
+function planSlide(){
+ let n=tour.people;
+ let roles=[['Le besoin et les indices','Présentez le client, le positionnement et les trois indices.'],['Les effets et le conseil','Expliquez les deux effets possibles, la solution et le moyen de la vérifier.']];
+ if(n>=3)roles=[roles[0],['Les effets sur le client','Expliquez deux liens entre indice, ressenti et comportement.'],['La décision','Défendez une modification précise et dites comment mesurer son effet.']];
+ if(n===4)roles=[['Le client','Présentez le besoin, la cible et le positionnement de l’enseigne.'],['Les preuves','Montrez trois indices précis en vous appuyant sur la scène et le son.'],...roles.slice(1)];
+ return tourTitle('Préparation • 5 min','Qui prend la parole et pour dire quoi ?')+
+ `<article class="prepare"><div class="row spread"><h3>Répartition possible</h3><div class="seg">${[2,3,4].map(v=>btn('voices:'+v,v+' élèves',n===v?'sel':'')).join('')}</div></div>
+ <div class="roles" style="--voices:${n}">${roles.map((r,i)=>`<div><span>${two(i+1)}</span><h3>${r[0]}</h3><p>${r[1]}</p></div>`).join('')}</div>
+ <div class="advice"><b>Avant de passer</b><p>Chacun contribue aux idées et aide les autres à les préciser. Répétez une fois à voix haute, chronométrez-vous et préparez les transitions. Gardez uniquement des mots-clés sous les yeux.</p></div></article>`
+}
+function speakSlide(){
+ const k=tour.count,d=Math.floor(900/k);
+ return tourTitle('Oraux • 15 min à partager','Comment défendre votre proposition ?')+
+ `<div class="cols speak"><article><div class="kicker">Un extrait d’oral possible • Librairie du Parc</div><blockquote>« La lumière attire le regard sur le livre orange. Le client pourrait s’approcher, mais le panneau “Nouveautés” ne dit pas s’il s’agit d’un polar. Pour l’aider à choisir son cadeau, nous proposons d’indiquer le genre du livre. Nous vérifierons si les clients trouvent un polar plus vite. »</blockquote>
+ <p><b>À vous de jouer.</b> Développez vos deux analyses, regardez le public et passez la parole à chaque membre.</p></article>
+ <aside class="darkGuide"><div class="kicker">Temps par équipe</div><strong class="bigtime">${mm(d)}</strong><p>${900%k?'Environ, transitions comprises.':'Transitions comprises.'}</p><label for="demoCount">Nombre d’équipes dans cet exemple</label><select id="demoCount">${Array.from({length:20},(_,i)=>`<option value="${i+1}" ${i+1===k?'selected':''}>${i+1} équipe${i?'s':''}</option>`).join('')}</select><p class="note">Le temps réel sera calculé à partir du tirage.</p></aside></div>`
+}
+function debrief(){
+ return tourTitle('Bilan • 5 min','Quel conseil vous a convaincus ?')+
+ `<div class="cols debrief"><article><div class="kicker">Pendant les passages</div><h3>Écoutez aussi les autres équipes.</h3>${line(['','Relevez une preuve.','Quel élément de la photo, de la bande-son ou du témoignage appuie leur proposition ?'],0)}${line(['','Discutez la solution.','Répond-elle vraiment au besoin du client ? Quel résultat permettrait de le vérifier ?'],1)}</article>
+ <article><div class="kicker">Exemple de retour constructif</div><blockquote>« Le repère “Roman policier” répond bien à l’hésitation du client. Je le placerais juste devant le livre pour qu’il n’y ait aucun doute sur le titre concerné. »</blockquote><p><b>À retenir.</b> Une recommandation convaincante part d’un fait précis, explique un effet possible et propose une action utile au client.</p></article></div>`
+}
+function sumExample(){
+ const g=tour.marks,team=g[0]+g[1]+g[2],ind=g[3]+g[4]+g[5]+g[6],score=team+ind+g[7];
+ const line=(n,c)=>`<div class="row spread sampleRow" title="${esc(c[2])}"><label for="guess${n}">${c[0]}</label><select data-guess="${n}" id="guess${n}">${(n===7?[0,1.5,3]:Array.from({length:c[1]+1},(_,x)=>x)).map(x=>`<option value="${x}" ${g[n]===x?'selected':''}>${n===7?'+'+num(x):x+' / '+c[1]}</option>`).join('')}</select></div>`;
+ return tourTitle('Notation • Exemple fictif • Aucun enregistrement','Pourquoi deux coéquipiers peuvent-ils avoir des notes différentes ?')+
+ `<div class="example-marks"><article><div class="row spread"><h3>Équipe</h3><span class="badge">${team}/10</span></div>${criteria.slice(0,3).map((c,i)=>line(i,c)).join('')}<p class="hint">Les trois premiers critères sont communs à toute l’équipe.</p></article>
+ <article><div class="row spread"><h3>Élève ${tour.sample?'B':'A'}</h3><span class="badge">${ind}/10</span></div>${criteria.slice(3).map((c,i)=>line(i+3,c)).join('')}</article>
+ <aside class="darkGuide"><div class="kicker">Note individuelle</div><div class="bigtime" aria-live="polite">${num(Math.min(20,score))}<small>/20</small></div><b>${team} + ${ind} + ${num(g[7])} = ${num(score)}</b><p>${score>20?'La note est plafonnée à 20.':'Équipe + élève + bonus de tenue.'}</p><div class="row">${[0,1].map(n=>btn('sample:'+n,'Élève '+(n?'B':'A'),tour.sample===n?'lime':'')).join('')}</div></aside></div>
+ <div class="row spread demofoot"><span>Comparez A et B. Modifiez les scores pour tester le barème.</span>${btn('sample:2','Réinitialiser l’exemple','subtle','reset')}</div>`
+}
+function showCase(){
+ const t=tasks.find(t=>t.code===tour.code);
+ return title('Dossier '+t.code+' • '+t.shop[0],t.title,btn('browse','Toutes les missions')+btn('showForm','Voir la trame','primary','book'))+
+ `<div class="cols dossier">${scene(t)}<article>${brief(t)}<p>Appuyez votre réponse sur les indices de la photo, de l’extrait et du témoignage.</p></article></div>`
+}
+function formPreview(){
+ const t=tasks.find(t=>t.code===tour.code);
+ return title('Fiche équipe • '+t.shop[0]+' • '+t.code,'Que faut-il préparer ?',btn('look:'+t.code,'Retour au dossier')+btn('lesson:7','Barème','primary','grid'))+
+ `<article class="formview">${prompts.map((p,j)=>line(p,j)).join('')}<p class="hint">Sur la fiche élève, un champ sous chaque question permet d’écrire des mots-clés. Ils restent sur l’appareil. La réponse est présentée à l’oral.</p></article>`
+}
+function guideContent(){
+ if(tour.tab==='all'){
+  return title('4 enseignes • 20 dossiers','Parcourir les missions',btn('lesson:'+tour.page,'Retour à la présentation'))+
+  `<div class="catalog openCases">${shops.map(s=>`<article>${photo(s)}<section><h3>${s[0]}</h3>${tasks.filter(t=>t.shop===s).map(t=>btn('look:'+t.code,`<b>${t.code}</b>${t.title}`)).join('')}</section></article>`).join('')}</div>`
+ }
+ if(tour.tab==='case')return showCase();
+ if(tour.tab==='form')return formPreview();
+ if(tour.page===7)return tourTitle('Évaluation • Équipe /10 + élève /10 + bonus de tenue','Comment gagner les 20 points ?')+rubric(true)+btn('print','Imprimer la grille','subtle','print');
+ return [introSlide,missionSlide,observed,analyse,planSlide,speakSlide,debrief,null,sumExample][tour.page]();
+}
+function tourControl(action){
+ const [a,arg]=action.split(':'),n=Number(arg);
+ if(!tour&&!['lesson','browse'].includes(a))return false;
+ if(a==='lesson'){if(!Number.isInteger(n)||n<0||n>8)return false;openTour(n)}
+ else if(a==='browse'){if(!tour)openTour(1);tour.tab='all'}
+ else if(a==='look'&&tasks.some(t=>t.code===arg)){tour.tab='case';tour.code=arg}
+ else if(a==='showForm'&&tour.code)tour.tab='form';
+ else if(a==='goTeams'||a==='exitTour')leaveTour(a==='goTeams');
+ else if(a==='voices'&&[2,3,4].includes(n))tour.people=n;
+ else if(a==='sample'&&[0,1,2].includes(n)){
+  if(n===2){tour.sample=0;tour.marks=[3,3,2,2,2,2,1,1.5];tour.other=null}
+  else if(n!==tour.sample){const old=tour.marks.slice(3);tour.marks.splice(3,5,...(tour.other||[3,3,2,2,3]));tour.other=old;tour.sample=n}
+ }
+ else return false;
+ render();if(!['voices','sample'].includes(a))window.scrollTo(0,0);
+ return true
+}
+function tourNav(){
+ const i=tour.page;
+ return `<div class="strip tour-strip"><nav aria-label="Présentation">${chapters.map((p,j)=>btn('lesson:'+j,p,tour.tab==='slide'&&i===j?'active':'')).join('')}</nav>${btn('exitTour',resumeLabel(),'primary',learner?'arrow':'team')}</div>`
+}
+function displayTour(){
+ $('#steps').innerHTML=tourNav();
+ $('#main').innerHTML=`<div class="guide">${guideContent()}</div>`;
+ $('#foot').innerHTML=`<div class="row">${!learner?btn('goTeams','Équipes','link','team'):''}${btn('browse','Les 20 missions','link','book')}${btn('lesson:7','Grille sur 20','link','grid')}</div><span>Présentation • ${tour.paused?'Chronomètre en pause':'Navigation libre'} • ${learner?'Consignes':'Aucune note enregistrée dans ce mode'}</span>`;
+}
+function handleKeys(e){
+ if(!tour||e.altKey||e.ctrlKey||e.metaKey||e.shiftKey||$('#dialog').open||e.target.closest?.('input,textarea,select,[contenteditable="true"]'))return;
+ const k=e.key;
+ let a='';
+ if(k==='Escape')a='exitTour';
+ else if(tour.tab==='slide'&&k==='ArrowRight'&&tour.page<8)a='lesson:'+(tour.page+1);
+ else if(tour.tab==='slide'&&k==='ArrowLeft'&&tour.page>0)a='lesson:'+(tour.page-1);
+ if(!a)return;
+ e.preventDefault();if(projected)askTour(a);else tourControl(a)
+}
+function askTour(action){
+ opener.postMessage({tag:'defi-navigate',action},location.protocol==='file:'?'*':location.origin)
+}
+document.addEventListener('keydown',handleKeys);
+document.addEventListener('change',e=>{
+ if(!tour)return;
+ const el=e.target;
+ const a=el.id==='demoCount'?'count':el.dataset.guess!==undefined?'mark:'+el.dataset.guess:'';
+ if(!a)return;
+ if(projected){askTour(a+':'+el.value);return}
+ adjustExample(a+':'+el.value);
+});
+function adjustExample(action){
+ if(!tour)return;
+ const [a,j,v]=action.split(':');
+ if(a==='mark'&&/^[0-7]$/.test(j)&&(+j===7?[0,1.5,3].includes(+v):Number.isInteger(+v)&&+v>=0&&+v<=criteria[+j][1]))tour.marks[+j]=+v;
+ else if(a==='count'&&Number.isInteger(+j)&&+j>=1&&+j<=20)tour.count=+j;
+ else return;
+ render();$(a==='mark'?'#guess'+j:'#demoCount')?.focus({preventScroll:true})
+}
+if(!learner&&!projected&&location.hash==='#presentation')openTour(0);
+
 if(projected){document.title='Projection • Le Défi des experts';document.body.classList.add('projected');opener.postMessage({tag:'defi-ready'},location.protocol=='file:'?'*':location.origin)}
 else render();
 
