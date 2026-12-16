@@ -1,0 +1,500 @@
+<!doctype html>
+<html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#102f2b"><meta name="robots" content="noindex,nofollow"><meta name="referrer" content="no-referrer"><title>Le Défi des experts en merchandising | 1MCVA</title>
+<style>*{box-sizing:border-box}
+:root{--ink:#132f2c;--green:#105740;--deep:#103f33;--muted:#51655f;--line:#d6e0d9;--paper:#f4f6f1;--lime:#d8f393;--mint:#e1f4e3;--orange:#ffe2bd;--max:1480px;--pad:clamp(16px,3vw,60px);font:clamp(16px,1.14vw,21px)/1.4 "Avenir Next","Segoe UI",Arial,sans-serif;color:var(--ink);background:var(--paper);font-variant-numeric:tabular-nums}
+body,h1,h2,h3,p,blockquote{margin:0}body{min-width:310px}
+h1,h2,h3{line-height:1.13;letter-spacing:-.034em;text-wrap:balance}
+h1{font-size:clamp(2rem,3.8vw,4.2rem);font-weight:770}h2{font-size:1.52rem}h3{font-size:1.17rem}
+p{margin:.65em 0;line-height:1.5}a{color:var(--green);font-weight:bold;text-underline-offset:.2em;overflow-wrap:anywhere}button,input,textarea,select{font:inherit;color:inherit}
+button,select{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;min-height:2.55rem;padding:.53rem .92rem;border:1px solid var(--line);border-radius:.7rem;cursor:pointer;background:white;font-size:.95rem;font-weight:650;line-height:1.22;transition:background .15s,box-shadow .15s}
+button:hover,select:hover{box-shadow:0 0 0 2px #42927370}
+button:active{transform:translateY(1px)}button:focus-visible,select:focus-visible,input:focus-visible,textarea:focus-visible,summary:focus-visible{outline:3px solid #ec8c37;outline-offset:2px}
+button:disabled,select:disabled{cursor:default;opacity:.5;box-shadow:none}
+button svg,.pic svg{flex:none;width:1.15rem;height:1.15rem;stroke:currentColor;fill:none;stroke-width:1.85;stroke-linecap:round;stroke-linejoin:round}
+button.primary,button.sel,.dark{background:var(--green);color:white;border-color:var(--green)}button.primary:hover,.dark{background:var(--deep)}.block{width:100%;min-height:2.95rem;font-size:1.02rem}
+.subtle,.link,.icon{background:transparent;border-color:transparent}.link{padding:.32rem;color:var(--green);min-height:2rem;font-size:.88rem}
+.subtle:hover,.link:hover{box-shadow:none;background:#dfece4}.icon{padding:.35rem;min-width:2.45rem;min-height:2.45rem}.lime{background:var(--lime);color:var(--deep)}
+.row,#head,footer,.brand,.strip,nav,.timer,.seg,.sound,.modalhead{display:flex;align-items:center;gap:.6rem}.row{flex-wrap:wrap}.spread,#head,footer,.strip,.sound,.modalhead{justify-content:space-between}.end{justify-content:flex-end}
+#head,.strip,main,footer{margin:auto;max-width:var(--max);padding-inline:var(--pad)}
+#head{min-height:4.45rem;background:white;padding-block:.62rem;box-shadow:0 0 0 100vmax #fff;clip-path:inset(0 -100vmax)}
+.brand{line-height:1.12;font-size:1.13rem;letter-spacing:-.025em;font-weight:760}.brand svg{width:2.72rem;height:2.72rem}.brand small{display:block;color:var(--muted);font-size:.76rem;letter-spacing:.03em;margin-top:.23rem;font-weight:550}
+#steps{background:#e8ede7;border-block:1px solid var(--line)}#steps:empty{display:none}
+.strip{padding-block:.45rem;gap:.8rem}nav{gap:.15rem;flex-wrap:wrap}
+nav button{padding:.38rem .55rem;font-size:.87rem;font-weight:600;min-height:2.26rem;background:none;color:#344c43;border-color:transparent}
+nav button:disabled{opacity:.68}
+nav span{display:inline-grid;place-items:center;background:#d8e2d9;border-radius:50%;width:1.45rem;height:1.45rem;font-weight:700;font-size:.76rem}
+nav .active{color:#fff;background:var(--deep)}nav .active span{color:var(--ink);background:var(--lime)}
+.timer{padding:.3rem .44rem .3rem .85rem;color:white;background:var(--ink);border-radius:.85rem;gap:.3rem;flex-shrink:0}.timer b{font-size:1.58rem;line-height:1.1;letter-spacing:-.02em;margin-right:.32rem}.timer .icon{min-height:2rem;min-width:2rem;border-radius:.54rem}.minute{min-height:1.9rem;font-size:.76rem;background:none;padding:.25rem .44rem;border-color:#78998f}.timer.urgent{background:#8c3823}
+main{padding-top:1.25rem}footer{font-size:.82rem;padding-block:1rem 1.4rem;color:var(--muted);flex-wrap:wrap}footer span{font-size:.79rem}
+article,aside,.paper{background:white;border:1px solid var(--line);border-radius:1.2rem;padding:clamp(1rem,1.7vw,2rem);min-width:0;box-shadow:0 2px 3px #142c2504}
+.cols{display:grid;grid-template-columns:1fr 1fr;gap:1.1rem}.hero{background:#103f33;color:white;display:flex;justify-content:space-between;align-items:stretch;overflow:hidden;border-radius:1.25rem;position:relative;isolation:isolate;margin-bottom:1.1rem}
+.hero>div:first-child{padding:1.35rem 0 1.47rem 2rem;z-index:1}.hero h1{font-size:clamp(2.2rem,3.25vw,3.85rem);line-height:1.02;letter-spacing:-.045em}.hero em{font-style:normal;color:var(--lime);font-weight:600}
+.kicker,label{color:var(--green);font-weight:740;font-size:.78rem;line-height:1.4}.kicker{text-transform:uppercase;letter-spacing:.11em;margin-bottom:.6rem}.hero .kicker{color:#c6e4d8}
+.band{position:absolute;inset:0 -1% 0 46%;display:flex;gap:.4rem;transform:skewX(-11deg);overflow:hidden}.band img{width:25%;object-fit:cover;height:100%;min-width:0}.band img:nth-child(3){object-position:44% 50%}
+.setup{grid-template-columns:minmax(0,1.32fr) minmax(0,1fr)}
+.setup article{display:flex;flex-direction:column}.seg{gap:.22rem;background:#edf1ed;border-radius:.78rem;padding:.19rem}.seg button{border:0;background:transparent;min-height:2.15rem;padding:.4rem .86rem;font-size:.91rem;flex:auto}.seg .sel{background:white;color:var(--deep);box-shadow:0 1px 5px #163c2920}
+.bar{margin:.8rem 0 1rem}.badge,.code{padding:.29rem .63rem;font-size:.88rem;background:var(--mint);color:var(--deep);font-weight:bold;border-radius:.5rem}
+.names{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.5rem;align-content:start;margin-bottom:1rem}
+.names button{min-width:0;padding:.48rem .3rem;min-height:2.7rem;font-size:.95rem;overflow-wrap:anywhere;color:#536760;font-weight:600}.names .yes{border-color:#acdbbd;color:var(--deep);background:#e3f5e8}.names .yes svg{width:.9rem;stroke-width:2.6}
+.hint,small{font-size:.87rem;color:var(--muted);line-height:1.45}.setup .hint{margin-top:auto}.wheelzone{display:grid;grid-template-columns:1.45fr 1fr;align-items:center;margin:auto 0;gap:1.2rem;padding:.6rem 0}.wheelzone .hint{margin-top:.7rem;margin-bottom:0}.wheelzone select{width:100%;margin-bottom:.8rem}label{display:block;margin-bottom:.28rem;font-size:.88rem}
+.wheel{position:relative;margin:auto;max-width:17rem;width:100%;filter:drop-shadow(0 3px 4px #103d3120)}
+.wheel svg{width:100%;display:block}.wheel:after{content:'';position:absolute;left:calc(50% - .8rem);top:-1%;border-top:1.9rem solid #f28246;border-inline:.82rem solid transparent;filter:drop-shadow(0 2px 2px #18281745)}
+.wheel b{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:32%;aspect-ratio:1;border-radius:50%;box-shadow:0 1px 7px #12281c50;background:#fff;display:flex;align-items:center;justify-content:center;flex-direction:column;font-size:1.45rem;line-height:1.05}.wheel small{font-size:.69rem}
+.landing p{color:var(--muted);max-width:55ch;margin:.8rem 0 1.15rem}.flow{margin-top:1.05rem;display:grid;grid-template-columns:repeat(auto-fit,minmax(110px,1fr));gap:.4rem}.flow div{font-size:.88rem;padding:.72rem .8rem;border-left:3px solid #aac9b5}.flow b{display:block;color:var(--green);font-size:1rem}
+.title{margin:.2rem 0 1.1rem;gap:.75rem}.title .kicker{margin-bottom:.28rem}.title h2,.intro h1{font-size:clamp(1.7rem,2.4vw,2.7rem)}
+.boards,.lesson{display:grid;grid-template-columns:1fr minmax(180px,19%);gap:1rem;align-items:start}
+.boards aside,.lesson aside{text-align:center;background:var(--deep);color:#fff;padding:1rem}.boards .subtle:hover{color:var(--ink)}
+.qr{padding:.3rem;display:block;width:100%;background:white;color:var(--green);font-weight:700;max-width:18rem;margin:auto}.qr img{display:block;width:100%;height:auto}.qr span{display:block;padding-bottom:.45rem}.bigqr{width:min(100%,48vh);image-rendering:pixelated}.center{text-align:center}
+.cards{display:grid;gap:.9rem;grid-template-columns:repeat(2,minmax(0,1fr))}
+.teamcard{position:relative;padding:0;justify-content:start;align-items:stretch;overflow:hidden;text-align:left;border-radius:1rem;gap:0;min-height:8.45rem;box-shadow:0 2px 3px #0f33260c}
+.teamcard img{width:30%;object-fit:cover;min-width:0;position:absolute;inset:0 auto 0 0;height:100%}.teamcard section{padding:1rem 1.05rem;flex:1;margin-left:30%}.teamcard strong{font-size:.85rem;color:var(--green)}.teamcard h3{margin:.18rem 0 .45rem;font-size:1.52rem}.teamcard span{font-size:1.06rem;line-height:1.35;overflow-wrap:anywhere}
+.code{background:var(--lime);font-size:1.08rem;letter-spacing:.04em}
+.compact{gap:.6rem;grid-template-columns:repeat(3,minmax(0,1fr))}.compact .teamcard{min-height:0}.compact .teamcard img{display:none}.compact .teamcard section{margin:0;padding:.7rem}.compact h3{display:none}
+.lesson{grid-template-columns:1fr minmax(210px,25%)}.lead{font-size:1.34rem;max-width:70ch;margin:0 0 1rem;font-weight:550}.line{display:flex;align-items:flex-start;gap:1.1rem;margin:1.15rem 0}.line b{border-radius:50%;padding:.55rem;background:var(--lime);color:var(--deep);min-width:2.6rem;aspect-ratio:1;display:grid;place-items:center;font-size:1.1rem}.line p{font-size:1.06rem;margin:.36rem 0 0}.teamnav{margin:1rem 0}.teamnav button{font-size:.9rem}
+.dossier{grid-template-columns:1.1fr 1fr;align-items:stretch}.scene{padding:0;overflow:hidden;align-self:start}.pic{display:block;padding:0;border:none;width:100%;position:relative;border-radius:0;background:#17362e}.pic img{display:block;width:100%;max-height:52vh;object-fit:contain;aspect-ratio:1.5}.pic span{background:#0d2f29dd;color:white;display:flex;align-items:center;gap:.45rem;position:absolute;right:.8rem;bottom:.8rem;padding:.6rem;border-radius:.7rem}.sound{padding:.68rem 1rem;flex-wrap:wrap}.sound h3{font-size:1rem}.sound audio{height:2.7rem;max-width:100%;flex:1;min-width:min(100%,215px)}.zoom img{width:100%;object-fit:contain;max-height:74vh}
+blockquote{background:#f1f5ea;border-radius:.9rem;padding:1.12rem 1.2rem;margin:.8rem 0 1.3rem;font-size:clamp(1.2rem,1.6vw,1.6rem);line-height:1.4;font-weight:500;letter-spacing:-.018em}
+.question{font-size:1.4rem;line-height:1.33;margin:.6rem 0 1.5rem}.teamnames{padding-bottom:.8rem;border-bottom:1px solid var(--line);margin-bottom:1.2rem}
+.catalog{display:grid;grid-template-columns:1fr 1fr;gap:1.2rem;margin-top:1.3rem}.catalog article{padding:0;overflow:hidden;display:grid;grid-template-columns:32% auto}.catalog img{width:100%;height:100%;object-fit:cover}.catalog section{padding:1.1rem}.catalog .row{margin-top:.85rem;gap:.45rem}.codebtn{background:var(--mint);color:var(--green);padding:.6rem;min-width:2.8rem}.intro{margin:1rem 0}.sheet,.paper{margin-top:1.1rem}
+details{margin:.85rem 0;padding:.7rem;background:#ebf4ee;border-radius:.7rem}summary{cursor:pointer;font-weight:690;color:var(--green)}
+.rubric{padding:1rem 1.2rem}.legend{margin-bottom:.65rem}.legend strong{padding:.4rem .85rem;border-radius:.54rem;font-size:.92rem}.legend strong:first-child,.r0 th,.r1 th,.r2 th,.common{background:var(--mint)}.legend strong:nth-child(2),.r3 th,.r4 th,.r5 th,.r6 th{background:#e8edf8}.legend strong:last-child,.r7 th{background:var(--orange)}
+table{width:100%;border-collapse:collapse;font-size:.97rem;text-align:left}th,td{border-bottom:1px solid var(--line);padding:.52rem .75rem;line-height:1.32}thead th{color:#536a62;font-size:.85rem}.rubric td:last-child,.rubric thead th:last-child{text-align:center;font-size:1.02rem;font-weight:bold}.rubric tbody th{width:20%}.rubric .hint{margin-top:.75rem}
+dialog{padding:0;border:1px solid var(--line);border-radius:1.1rem;width:min(92vw,640px);max-width:96vw;max-height:94dvh;color:var(--ink);background:white;box-shadow:0 30px 90px #0d2f2940}dialog.wide{width:min(96vw,1100px)}dialog::backdrop{background:#061f1dc2}.modalhead{padding:.76rem 1.25rem;border-bottom:1px solid var(--line);position:sticky;top:0;background:white;z-index:3}.inner{padding:1.1rem 1.35rem}.inner p:first-child{margin-top:0}.lex{display:grid;grid-template-columns:1fr 1fr;gap:1rem}.lex>div{background:var(--paper);padding:1rem;border-radius:.7rem}.lex p{margin-bottom:0}
+input,textarea{width:100%;padding:.72rem;border:1px solid #abc2b6;border-radius:.65rem;background:#fcfdfb}textarea{resize:vertical;display:block;margin:.75rem 0 1rem}#issue{color:#973a16;margin:.5rem 0}.scroll{overflow:auto}#groupGrade{max-width:100%}.scores{min-width:680px}.scores th,.scores td{padding:.33rem;white-space:nowrap;border:none}.scores select,.common select{padding:.32rem;min-width:3.7rem;min-height:2.25rem}.common{padding:.68rem;gap:1rem;border-radius:.65rem}.common label{margin:0;font-size:.95rem}.set{background:#e4f6ec;color:#125541;border-color:#77b18b}.scores .feedback{padding:.4rem .6rem;font-size:.85rem;margin-bottom:.55rem}
+.toast{position:fixed;bottom:1.25rem;left:50%;z-index:21;transform:translate(-50%,25px);padding:.8rem 1.3rem;background:#142d29;color:white;border-radius:.8rem;pointer-events:none;opacity:0;transition:.18s}.toast.on{opacity:1;transform:translate(-50%,0)}.papergrid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}.papergrid img{width:100%}.paper .qr{width:8rem;margin:0}.paper h3{margin-top:.6rem}.projected #head{min-height:3.5rem}.projected footer{display:none}.projected .timer b{font-size:1.95rem}.projected .timer{padding:.23rem 1rem}
+
+@media(min-width:1051px) and (max-width:1260px){nav button{font-size:.8rem;padding:.3rem;gap:.22rem}nav{gap:.04rem}.strip{padding-inline:1.6vw}.tools{gap:.35rem}}
+@media(max-height:820px) and (min-width:1050px){
+:root{font-size:15px}.hero>div:first-child{padding-block:1.05rem}.hero h1{font-size:2.55rem}.wheel{max-width:14.5rem}.setup article{padding:1.05rem 1.25rem}.names button{min-height:2.3rem}.bar{margin:.65rem 0}.rubric td,.rubric th{padding:.37rem .62rem}main{padding-top:.9rem}.title{margin-bottom:.75rem}.teamcard{min-height:7.8rem}.teamcard section{padding:.7rem 1rem}}
+@media(max-width:1050px){:root{--pad:2vw}nav button{padding:.4rem;font-size:.81rem}nav span{display:none}.setup{grid-template-columns:1.25fr 1fr}.names{grid-template-columns:repeat(3,minmax(0,1fr))}.tools{gap:.23rem}.tools button{padding:.4rem}.tools .icon{min-width:2rem}.wheelzone{gap:.45rem;grid-template-columns:1fr 1fr}.wheel b{font-size:1.1rem}.wheel small{font-size:.6rem}.hero h1{font-size:2.15rem}.teamcard img{width:24%}.teamcard section{margin-left:24%;padding:.68rem}.cards{gap:.65rem}.compact{grid-template-columns:1fr 1fr}.catalog article{display:block}.catalog img{height:10rem}.setup .seg button{padding:.35rem .62rem}.band{left:49%}}
+@media(max-width:850px){:root{--pad:16px}.strip{flex-wrap:wrap;justify-content:center;gap:.28rem}.tools button{font-size:.86rem}#head{flex-wrap:wrap}.setup,.dossier,.landing{grid-template-columns:1fr}.names{grid-template-columns:repeat(4,minmax(0,1fr))}.wheelzone{grid-template-columns:1fr 1fr;gap:1.4rem;max-width:33rem;margin:auto}.wheel{max-width:13rem}.hero>div:first-child{padding-left:1.35rem}.hero h1{font-size:1.9rem}.band{left:52%}.boards{grid-template-columns:1fr}.boards aside{display:flex;align-items:center;gap:1rem;text-align:left}.boards .qr{max-width:9rem;margin:0}.boards .qr span{display:none}.teamcard{min-height:0}.teamcard span{font-size:1rem}.lesson{grid-template-columns:1fr}.lesson .qr{max-width:10rem}.papergrid{grid-template-columns:1fr}.catalog .codebtn{min-width:2.5rem}.pic img{max-height:none}.cols{gap:.8rem}}
+@media(max-width:640px){:root{--pad:12px;font-size:15px}#head{justify-content:center;padding:.5rem;gap:.35rem}.brand{font-size:1rem}.brand small{display:inline;margin-left:.48rem;font-size:.7rem}.brand svg{width:2.1rem;height:2.1rem}.tools{justify-content:center}.tools button{min-height:2.45rem;padding:.28rem .4rem}.tools svg{width:1rem}.hero{flex-direction:column}.hero>div:first-child{padding:1.1rem 1.2rem}.band{position:static;height:6.5rem;transform:none;gap:.23rem}.hero h1{font-size:2rem}.hero .kicker{font-size:.7rem}.strip nav{width:100%;display:grid;grid-template-columns:repeat(4,1fr)}nav button{padding:.22rem .08rem;min-height:1.9rem}.names{grid-template-columns:repeat(3,minmax(0,1fr));gap:.37rem}.names button{font-size:.87rem;gap:.18rem}.setup article{padding:.9rem}.seg button{font-size:.84rem}.bar{gap:.4rem}.bar .link{font-size:.8rem}.wheelzone{gap:.55rem;width:100%}.wheel b{font-size:1rem}.wheel small{display:none}.wheelzone select{font-size:.86rem}.cards,.catalog,.lex{grid-template-columns:1fr}.catalog article{display:grid;grid-template-columns:27% 1fr}.catalog img{height:100%}.catalog section{padding:.8rem}.catalog .row{gap:.27rem}.catalog .codebtn{padding:.35rem;min-width:2.3rem}.title h2{font-size:1.47rem}.rubric{padding:.5rem}.rubric td,.rubric th{padding:.45rem .27rem;font-size:.88rem;overflow-wrap:anywhere}.rubric tbody th{width:25%}.legend{gap:.25rem}.legend strong{font-size:.79rem;padding:.34rem}.inner{padding:.86rem}.teamnav button{font-size:.84rem;padding:.44rem}.papergrid{display:block}.toast{width:90%}.flow{grid-template-columns:1fr 1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+@page{size:A4 portrait;margin:13mm}
+@media print{*{print-color-adjust:exact}body,:root{background:white;font-size:11pt}#head,#steps,footer,button,audio,.toast,.pic span,dialog,.sheet button{display:none!important}main{padding:0}.title{margin:0 0 .6rem}article,.rubric{box-shadow:none;padding:.3rem;border:0}.paper{margin:0;break-after:page;break-inside:avoid}.paper:last-child{break-after:auto}.paper .qr,.pic{display:block!important}.papergrid,.dossier{display:grid;grid-template-columns:1fr 1fr}.papergrid .question,.dossier .question,blockquote{font-size:1.1rem;margin:.5rem 0}.paper .line{margin:.85rem 0}.paper .line p,.line p{margin:0;font-size:1rem}.paper .qr{width:7rem}.paper .qr span{display:none}.line{break-after:avoid}.rubric th,.rubric td{padding:.8rem .42rem}.pic img{height:auto}.sheet textarea{break-inside:avoid}textarea::placeholder{color:transparent} .sheet{margin:0}.sheet .line{margin:.5rem 0}.sheet textarea{margin:.3rem 0;min-height:2rem}.sheet .line b{font-size:.98rem}.sheet h3{font-size:1.05rem}}
+.anchor{color:var(--muted);font-size:.84rem;margin-top:.35rem}.writein{display:none}.monitor{padding:.5rem;margin-bottom:.75rem;border-radius:.75rem;background:#edf2ed}.monitor strong{font-size:1.16rem;margin-right:auto}
+@media print{.writein{display:block;border:1px solid var(--line);border-radius:.7rem;padding:.3rem .9rem;margin-top:1.1rem;line-height:1.55}.anchor{margin-top:.9rem}.rubric td,.rubric th{padding:.83rem .4rem}.rubric .hint,.anchor{font-size:.92rem}.legend{margin-block:1.1rem}.rubric{padding:0}.title .kicker{margin-bottom:.55rem}}
+</style></head>
+<body><header id="head"></header><div id="steps"></div><main id="main"></main><footer id="foot"></footer>
+<dialog id="dialog"></dialog><div class="toast" id="toast" role="status"></div>
+<noscript>Active JavaScript dans ton navigateur pour lancer le défi.</noscript>
+<script>
+'use strict';
+const preset=[], assets={}, url='https://azconsultingpro.github.io/1mcva-omnicanal/defi-merchandising/',qr='data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAAWgAAAFoAQAAAABSnlx4AAACdElEQVR4nO2awW7DMAxDyaH//8vcgZKc9FbATe1ELbC1zTsQgkBLsih88Pr7BG666aabbvqL9AsA6M8CBVAUEX8Ajacr6d6VfgFwLB1XQgBE/xFBHZ6uo3tX2vEGR8wpOehQBL6eLqT7JrQcV4H2kYj8D5Q8go4g20lsJvyNkrvS4SfOYkIQAYJOcdvJyPF1dO9KO96ZxOLhjYz4SPF1dO9K89zPE8O8ZWO5SsmDaFsIQUefVXcTAju/Z9Oq2q8qP1GCo84I/RVKnkGTjDNSiN6SALIKJ+Hvq+nekKYAMA7K9O6oAse/NPF1dO9KZyipHJwgbdvxx/hpJd1b04xwO8jMKCv9pErCxXTvSke3I8iu4nQfzXzPTybTdToyvzrh/buAGBKupns/+nBeVlOfp2Y6N+rZOrq3phXDbkZvw+pwGD19pPpiunel6SQWYm6SFuKOR2NKuJjuDemcDzLvFqoGDDcRMeYo6+jelX4BdXEZ09j3YWzeZH5ZybNol+Bk5nU0OxIZOX6VkifQ0edAyuFUeAsxisFLlNyddj0Y8+4cf+dnRZdf4Dq6t6YFSrn7QEAC6fKEcW3MPi+n0Of7nUNmVwvU86rpNEGAJCWAlHSwGb+6v5xI26dV9wt+u0xxpdh+MpOu+VR0mjW7Kgfv/nIm7dR29w7ACY/s8yXvuF2h5Pb0aT9WHKU2bOVpJd1fzqHzYEQsIlds64v6vmEifdqPjdlUDa/G+re+r+SBtOvBnBMy1lLG+vequnelc9tbx3WfePV5OYU+7cf6U+xqAuO2rf17Fn0oPlBr38jrhhpkdT8/iX7bj/2hkqabbrrppj95/QOmIS3sZahkQgAAAABJRU5ErkJggg==';
+const shops=[
+['Nike','nike','Sneakers en rayon','Hip-hop instrumental','Une chaussure orange et ocre se détache parmi plusieurs modèles de taille comparable. Une main s’approche du rayon.','Le contraste de la chaussure orange avec son voisinage peut créer un point d’appel. La proximité des modèles facilite la comparaison, mais la couleur seule ne renseigne ni sur le confort ni sur la disponibilité.',[
+['Du mobile au rayon','J’ai repéré la paire orange sur mon téléphone. Est-ce exactement le même modèle ?','Comment faciliter le passage de la sélection en ligne au bon produit ?','Associer le visuel en ligne et la référence exacte sur un chevalet à côté de la chaussure, sans masquer le modèle. Vérifier si le client retrouve sa référence plus vite.'],
+['Marcher toute la journée','Je marche beaucoup. La plus voyante n’est peut-être pas la plus confortable.','Comment faire passer le client du regard à l’essai ?','Ajouter deux fiches d’usage et proposer un espace d’essai voisin. Compter les demandes d’essai, sans promettre un confort non vérifié.'],
+['Une paire à offrir','Je voudrais un cadeau original, mais mon budget est limité.','Comment attirer le regard sans compliquer la comparaison des prix ?','Aligner des étiquettes lisibles sous les modèles et isoler une sélection cadeau. Tester si le client identifie deux options dans son budget.'],
+['Le bon tempo','J’aime la musique, mais je veux aussi entendre les conseils du vendeur.','Comment conserver une ambiance sportive tout en facilitant le conseil ?','Comparer le rythme de l’extrait à l’énergie visuelle du rayon. Réduire le volume dans la zone de conseil et demander si les explications sont plus faciles à entendre.'],
+['Le modèle discret','Je cherche une paire sobre pour tous les jours. Je remarque surtout le modèle orange.','Comment rendre une autre partie de l’assortiment tout aussi facile à repérer ?','Créer un repère visuel pour les tons neutres à hauteur de regard. Vérifier si une personne trouve une paire discrète en quelques secondes.']]],
+['Apple','apple','Casques en démonstration','Lounge calme','Deux casques sont alignés à la même hauteur sur une table en bois clair, à proximité de grandes fenêtres.','Le bois clair, la lumière naturelle et les deux supports identiques peuvent donner une impression de simplicité. À hauteur égale, les deux casques se comparent facilement. La photo ne permet pas de juger leur qualité sonore.',[
+['Le premier essai','Je voudrais écouter un morceau, mais je ne sais pas si je peux toucher les casques.','Comment lever l’hésitation sans encombrer la table ?','Ajouter un repère discret « Essayez-moi » et un point de lancement audio. Comparer le nombre d’essais spontanés avant et après.'],
+['Comparer sans hésiter','Deux casques me plaisent. J’hésite entre les deux et je ne connais pas les différences.','Comment rendre la comparaison plus simple tout en préservant la sobriété du lieu ?','Proposer deux cartes de même format avec les mêmes caractéristiques vérifiées. Demander au client de citer la différence décisive.'],
+['Tester dans le calme','Je veux entendre les détails du morceau sans être gêné par le bruit autour de moi.','Comment concilier ambiance sonore et écoute individuelle ?','Prévoir une zone d’écoute à distance des enceintes et proposer le même extrait sur les deux appareils. Interroger les clients sur la gêne sonore.'],
+['En pleine lumière','J’apprécie la lumière, mais je distingue mal ce qui est indiqué sur la table.','Comment profiter de la clarté du magasin et rendre les informations plus lisibles ?','Tester des supports mats inclinés, avec un contraste plus marqué. Contrôler leur lisibilité depuis plusieurs angles aux heures les plus lumineuses.'],
+['Un accès facile','J’accompagne une personne qui se déplace en fauteuil. Nous souhaitons tester les deux modèles.','Comment vérifier que chacun peut s’approcher et manipuler les produits ?','Observer l’espace dégagé sans déduire une mesure de la photo. Vérifier la hauteur et le passage sur place, puis rapprocher un exemplaire du bord accessible.']]],
+['Zara','zara','Silhouette et portant','Pop lounge','Une veste bordeaux est portée sur un pantalon beige. Un portant de vestes bordeaux se trouve à proximité.','Le bordeaux se détache sur le fond clair. La silhouette complète peut aider à se projeter. Le portant voisin fait le lien entre le mannequin et le produit que le client peut prendre en main.',[
+['Retrouver sa taille','La veste du mannequin me plaît. J’ai peu de temps pour trouver ma taille.','Comment passer de la silhouette à l’essayage sans perdre le client ?','Conserver le portant près du mannequin et classer les tailles avec des séparateurs lisibles. Chronométrer la recherche d’une taille.'],
+['Composer une tenue','J’aime toute la silhouette. Où puis-je trouver le pantalon qui va avec cette veste ?','Comment encourager une vente complémentaire sans surcharger la présentation ?','Placer un exemplaire du pantalon près de la veste avec un rappel de la silhouette. Mesurer la part des essais associant les deux pièces.'],
+['Toucher la matière','La couleur me plaît, mais le tissu est-il agréable au toucher ?','Comment encourager la découverte tactile tout en gardant un rayon soigné ?','Dégager une pièce en bout de portant et la présenter de face. Vérifier si elle est davantage manipulée et prévoir sa remise en ordre.'],
+['Une tenue pour un entretien','Je cherche une tenue professionnelle. J’hésite à choisir une couleur aussi marquée.','Comment rassurer la cliente et lui laisser un choix ?','Présenter une variante neutre près de la silhouette et proposer deux associations. Observer si la cliente accepte de les comparer en cabine.'],
+['La boutique du soir','Après ma journée de travail, je veux essayer tranquillement une veste.','Quel rôle donner à la lumière et à la musique dans le parcours vers les cabines ?','Garder une lumière fidèle aux couleurs près du miroir et tester un volume plus doux vers les cabines. Recueillir l’avis des clients après essayage.']]],
+['Micromania','micro','Espace de jeu et figurines','Ambiance arcade','Une borne de course avec deux manettes, des liserés bleus et violets et des rayons de figurines et de peluches.','L’éclairage coloré et la borne peuvent évoquer une salle de jeux et donner envie d’essayer. Les objets exposés attirent aussi le regard. Selon le client, cette richesse visuelle peut distraire de la recherche initiale.',[
+['Deux joueurs, une borne','On aimerait tester le jeu à deux, mais on ne sait pas comment commencer.','Comment transformer l’envie de jouer en essai réussi ?','Ajouter un démarrage illustré en trois gestes près des manettes. Compter les essais lancés sans aide du vendeur.'],
+['Un cadeau à trouver','Je ne connais pas cet univers. Je cherche un cadeau pour mon neveu qui aime les figurines.','Comment guider une personne peu habituée à ce type de magasin ?','Créer un repère « Figurines » visible au-dessus du rayon et organiser les produits par univers. Tester le temps de repérage avec un visiteur débutant.'],
+['De la démo à l’achat','Le jeu présenté me plaît. Je veux savoir si je peux l’utiliser sur ma console.','Comment relier une démonstration à une offre compatible ?','Placer une fiche de compatibilité vérifiée et une indication du rayon près de la borne. Demander au joueur s’il sait quelle version chercher.'],
+['Fluidifier le passage','Quand des joueurs s’arrêtent, j’ai du mal à rejoindre les peluches.','Comment préserver l’animation et faciliter la circulation ?','Distinguer ce témoignage de ce que montre la photo. Délimiter une file latérale sans bloquer les rayons, puis compter les passages gênés.'],
+['Des conseils audibles','Les sons du jeu attirent mon attention, mais j’ai du mal à suivre les conseils.','Comment garder l’immersion et rendre la discussion avec le vendeur confortable ?','Diffuser le son près de la borne et proposer le conseil dans une zone plus calme. Comparer la compréhension des explications à deux endroits.']]]
+];
+const tasks=shops.flatMap((s,i)=>s[6].map(([title,client,question,key],j)=>({shop:s,code:'ABCD'[i]+(j+1),title,client,question,key})));
+const phases=[['Équipes',5],['Mission',5],['Observation',10],['Analyse fine',10],['Préparation',5],['Oraux',15],['Bilan',5]];
+const criteria=[
+['Fond',4,'1 pt par élément étayé parmi la cible, le positionnement, les indices visuels et un autre facteur d’ambiance.'],
+['Analyse fine',4,'1 pt par lien justifié entre indice et ressenti, ressenti et comportement, choix et cible, difficulté et solution.'],
+['Forme',2,'1 pt pour un plan clair et 1 pt pour une recommandation finale dans le temps imparti.'],
+['Prise de parole',3,'1 pt par qualité observable. Voix audible, débit intelligible, regard vers le public sans lecture continue.'],
+['Vocabulaire et registre',3,'3 vocabulaire métier précis • 2 registre correct, quelques maladresses • 1 au moins deux expressions familières ou tics gênants • 0 propos vulgaires ou déplacés.'],
+['Coopération',2,'1 pt pour une contribution utile à la préparation et 1 pt pour l’écoute et le partage de la parole.'],
+['Attitude professionnelle',2,'1 pt pour le respect des consignes et 1 pt pour une posture attentive et respectueuse pendant les autres passages.'],
+['Tenue professionnelle',3,'+0 sans tenue • +1,5 tenue partielle • +3 tenue complète, y compris la tenue de lutin convenue. Note plafonnée à 20.']
+];
+const prompts=[
+['Décrire','Qui veut acheter quoi ?','Précisez la cible, le besoin et le positionnement supposé. Justifiez ce dernier par un élément visible.'],
+['Observer','Quels indices pouvez-vous montrer ?','Relevez trois indices précis. Croisez couleur, éclairage, mobilier ou circulation avec l’extrait sonore ou la mise en scène des produits.'],
+['Interpréter','Quel effet sur le client ?','Pour deux indices, reliez le facteur d’ambiance à un ressenti possible puis à un comportement. Pourquoi cela convient-il, ou non, à cette cible ?'],
+['Conseiller','Que changer en priorité ?','Repérez une limite. Proposez un changement concret et expliquez comment vérifier son effet.'],
+['Présenter','Qui dit quoi ?','Répartissez le diagnostic, les preuves et la recommandation. Chacun prend la parole. Préparez des mots-clés, puis entraînez-vous sans lire.']
+];
+const terms=[
+['Facteur d’ambiance','Élément du point de vente qui contribue à l’atmosphère ressentie. La lumière, le son et la disposition du mobilier en font partie.'],
+['Marketing sensoriel','Utilisation d’un ou plusieurs sens pour faire vivre une expérience au client. Une photo ne permet pas de vérifier une odeur.'],
+['Cible','Clientèle à laquelle l’offre s’adresse. Appuyez-vous sur le besoin exprimé.'],
+['Positionnement','Image que l’enseigne souhaite occuper dans l’esprit du client par rapport à ses concurrents.'],
+['Assortiment','Ensemble des produits proposés par le point de vente.'],
+['Mise en scène','Façon de présenter les produits dans un décor ou une situation d’usage.'],
+['Point d’appel','Élément qui attire le regard et peut inciter à s’approcher.'],
+['Vente complémentaire','Proposition d’un produit qui complète utilement l’achat principal.']
+];
+
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c])),num=n=>String(n).replace('.',','),two=n=>String(n).padStart(2,'0'),mm=s=>two(Math.floor(s/60))+':'+two(s%60);
+const icons={expand:'M9 4H4v5m11-5h5v5M4 15v5h5m11-5v5h-5',team:'M15 20v-1a6 6 0 0 0-12 0v1M9 4a3.5 3.5 0 1 1 0 7 3.5 3.5 0 1 1 0-7M16 5q6 3 0 6m1 3q5 1 4 6',grid:'M4 4h16v16H4zM4 10h16M4 15h16M15 4v16',check:'m5 12 4 4L19 6',arrow:'M3 12h17m-7-7 7 7-7 7',play:'M6 4v16l13-8Z',pause:'M8 5v14m8-14v14',reset:'M4 10a8 8 0 1 1 1 6M4 4v6h6',close:'M6 6l12 12M6 18 18 6',lock:'M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3m-4 5v2',clock:'M12 3a9 9 0 1 0 .1 0M12 7v5l3 2',book:'M12 6Q6 3 2 5v14q5-2 10 1 5-3 10-1V5q-5-2-10 1v14',screen:'M2 4h20v13H2zM12 17v4M8 21h8',edit:'m4 16 13-13 4 4L8 20l-5 1Zm10-10 4 4',spin:'M3 6h3c6 0 6 12 12 12h3m-3-3 3 3-3 3M3 18h3q2 0 4-3m4-6q2-3 4-3h3m-3-3 3 3-3 3',qr:'M3 3h7v7H3zM14 3h7v7h-7zM3 14h7v7H3zM14 14h3v3h4m-7 4h3m4 0v-1',print:'M6 9V3h12v6M6 17H3V9h18v8h-3M6 14h12v7H6z'};
+function ico(k){return `<svg aria-hidden="true" viewBox="0 0 24 24"><path d="${icons[k]}"/></svg>`}
+function btn(a,t,c='',i='',at=''){return `<button type="button" class="${c}" data-a="${a}" ${at}>${i?ico(i):''}${t}</button>`}
+const tool=(a,t,i,c='')=>btn(a,'',c+' icon',i,`aria-label="${t}" title="${t}"`);
+const logo=`<div class="brand"><svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" rx="14" fill="#103f33"/><path d="M10 34V22l8-5v17zm10 0V15l8-5v24z" fill="#d2f581"/><path d="M30 34V13l8 5v16z" fill="#f3f5e6"/></svg><div>Atelier des ambiances<small>1MCVA • Vente</small></div></div>`;
+const media=(s,ext='jpg')=>assets[s[1]+'.'+ext]||'../atelier-des-ambiances/assets/'+s[1]+'.'+ext;
+const photo=s=>`<img src="${media(s)}" alt="${esc(s[4])}">`;
+const band=`<div class="band">${[2,1,0,3].map(i=>photo(shops[i])).join('')}</div>`;
+const disk='atelier.defi.1mcva.v1.'+(preset.length?'pro':'local');
+const projected=location.hash==='#projection'&&!!window.opener, learner=/^#(equipe|[A-D][1-5])$/.test(location.hash);
+let win,storeOK=true,pick=0,mode='board',view='stage',current=0,spin=false,sayTimer,autoNext=false;
+function fresh(rows){return {rows,att:[],group:'',size:4,count:0,teams:[],stage:0,oral:0,elapsed:0,end:0,marks:{},feedback:{},common:{},timeAdj:0}}
+let S=fresh(preset);
+if(!learner&&!projected){try{let v=JSON.parse(localStorage.getItem(disk));if(v&&Array.isArray(v.rows)&&v.rows.length)S=v}catch(e){storeOK=false}}
+if(!learner&&!projected&&!S.rows.length)mode='welcome';
+const ready=()=>S.teams.length>0,unit=i=>S.teams[i],task=i=>tasks[unit(i).id],names=i=>unit(i).people.map(k=>esc(S.rows[k][0])).join(' · ');
+const total=()=>S.att.length;
+const indices=()=>S.rows.map((r,i)=>i).filter(i=>!S.group||S.rows[i][1]===S.group);
+function say(t){clearTimeout(sayTimer);$('#toast').textContent=t;$('#toast').classList.add('on');sayTimer=setTimeout(()=>$('#toast').classList.remove('on'),3300)}
+function persist(){if(projected||learner)return;try{localStorage.setItem(disk,JSON.stringify(S));storeOK=true}catch{storeOK=false}}
+function sendBoard(payload){
+ if(win&&!win.closed)win.postMessage(payload,location.protocol==='file:'?'*':location.origin)
+}
+function cast(){if(!win||win.closed)return;const {marks,common,feedback,...clean}=S;win.postMessage({tag:'defi-board',data:clean,view,pick,mode},location.protocol=='file:'?'*':location.origin)}
+window.addEventListener('message',e=>{
+ if(location.protocol!=='file:'&&e.origin!==location.origin)return;
+ if(projected&&window.opener===e.source&&e.data?.tag==='defi-board'){S=e.data.data;view=e.data.view;pick=e.data.pick;mode=e.data.mode;render()}
+ else if(!projected&&win&&e.source===win&&e.data?.tag==='defi-ready')cast();
+});
+function modal(title,html,wide=false){
+ const d=$('#dialog');d.className=wide?'wide':'';
+ if(!projected&&!learner&&['Accès aux missions','Les mots du métier',...shops.map(s=>s[0]+' • '+s[2])].includes(title)){
+   d.dataset.shared='1';sendBoard({tag:'defi-show',kind:title,wide})
+ }
+ d.innerHTML=`<div class="modalhead"><h2>${title}</h2>${tool('close','Fermer','close')}</div><div class="inner">${html}</div>`;
+ if(!d.open)d.showModal();
+}
+$('#dialog').onclose=()=>{let d=$('#dialog');if(d.open)return;if(d.dataset.shared&&!projected)sendBoard({tag:'defi-hide'});d.innerHTML='';delete d.dataset.shared};
+window.addEventListener('message',e=>{
+ if(!projected||e.source!==opener)return;
+ if(e.data?.tag==='defi-hide'){closeBox();return}
+ if(e.data?.tag!=='defi-show')return;
+ const kind=e.data.kind,shop=shops.find(x=>x[0]+' • '+x[2]===kind);
+ if(shop)modal(kind,'<div class="zoom">'+photo(shop)+'</div>',true);
+ else if(kind==='Les mots du métier')modal(kind,correction(),true);
+ else if(kind==='Accès aux missions')modal(kind,'<div class="center"><img class="bigqr" src="'+qr+'" alt="Accès équipes"><p>Scannez et choisissez le code de votre équipe.</p></div>');
+});
+function closeBox(){if($('#dialog').open)$('#dialog').close()}
+function confirmAct(t,msg,action,label){modal(t,`<p>${msg}</p><div class="row end">${btn('close','Annuler')}${btn(action,label,'primary')}</div>`)}
+function allotted(i){let n=S.teams.length||1;return Math.floor((i+1)*900/n)-Math.floor(i*900/n)}
+function budget(){return Math.max(5,(S.stage===5?allotted(S.oral):phases[S.stage][1]*60)+S.timeAdj)}
+function left(){return Math.max(0,S.end?Math.ceil((S.end-Date.now())/1000):budget()-S.elapsed)}
+function clock(){
+ const el=$('#time');if(!el)return;
+ let v=left();el.textContent=mm(v);const monitor=$('#monitor');
+ if(monitor){monitor.textContent='Équipe '+(S.oral+1)+' • '+mm(v);monitor.style.color=v<=15?'#a23f20':'';}
+ if($('#playOral'))$('#playOral').textContent=S.end?'Pause':v?'Démarrer':'Relancer';
+ el.parentNode.classList.toggle('urgent',v<=15);
+ if(!v&&S.end&&!projected){
+  S.end=0;S.elapsed=budget();persist();cast();
+  if(S.stage===5&&autoNext&&S.oral<S.teams.length-1){go(5,S.oral+1,true);return}
+  if($('#run'))$('#run').innerHTML=ico('play');
+  if($('#goOral'))$('#goOral').innerHTML=ico('play')+'Relancer';
+  say(S.stage===5?'Temps de passage écoulé.':'Temps écoulé. Passe à la suite dès que la classe est prête.');
+ }
+}
+setInterval(clock,250);
+function timer(){
+ return `<div class="timer"><b id="time">${mm(left())}</b>${projected?'':tool('tick','Démarrer ou suspendre',S.end?'pause':'play','lime').replace('<button','<button id="run"')+tool('reset','Recommencer cette phase','reset')+btn('more','+1 min','minute')}</div>`;
+}
+function go(k,i=0,start=false){
+ if(!ready()&&k!==0)return;
+ S.stage=k;S.oral=i;S.elapsed=S.timeAdj=S.end=0;pick=i;view='stage';
+ if(start)S.end=Date.now()+budget()*1000;
+ render();window.scrollTo(0,0);
+}
+function random(n){
+ const a=new Uint32Array(1),lim=Math.floor(4294967296/n)*n;
+ do{crypto.getRandomValues(a)}while(a[0]>=lim);return a[0]%n
+}
+function shuffled(list){const a=list.slice();for(let i=a.length-1;i>0;i--){let j=random(i+1);[a[i],a[j]]=[a[j],a[i]]}return a}
+function groups(){let n=total();if(n<2)return 0;return Math.min(Math.floor(n/2),Math.max(Math.ceil(n/4),S.count||Math.round(n/S.size)))}
+function repart(n,k){
+ let a=Math.floor(n/k),b=n%k;
+ return [[k-b,a],[b,a+1]].filter(([q])=>q).map(([q,x])=>q+' '+['','','binôme','trinôme','groupe de 4'][x].replace('groupe',q>1?'groupes':'groupe')+(q>1&&x<4?'s':'')).join(' et ')
+}
+function teams(){
+ let deck=shops.map((s,i)=>shuffled([0,1,2,3,4]).map(x=>i*5+x)),pool=[];
+ for(let j=0;j<5;j++)pool.push(...shuffled(deck.map(d=>d[j])));
+ const people=shuffled(S.att),k=groups(),arr=Array.from({length:k},(_,i)=>({id:pool[i],people:[]}));
+ people.forEach((v,i)=>arr[i%k].people.push(v));return shuffled(arr)
+}
+function wheel(){
+ const list=S.att.map(i=>S.rows[i][0]),n=list.length||8,h=Math.PI*2/n;
+ const colors=['#134a3c','#d6f18c','#338669','#ffbb77','#195d50','#dcf2d4','#1d7258','#ffdeaa'];
+ const p=(a,r)=>[160+r*Math.cos(a),160+r*Math.sin(a)].join(' ');
+ let w='';
+ for(let i=0;i<n;i++){
+ let ang=h*i-Math.PI/2,txt=list[i]||'';
+ if(txt.length>12)txt=txt.slice(0,10)+'…';
+ w+=`<path d="M160 160 L${p(ang,153)} A153 153 0 ${h>Math.PI?1:0} 1 ${p(ang+h,153)}Z" fill="${colors[i%8]}" stroke="white" stroke-width="1.5"/><text transform="rotate(${(ang+h/2)*180/Math.PI} 160 160)" x="299" y="160" dominant-baseline="central" text-anchor="end" fill="${i%2?'#142e28':'white'}" font-size="${Math.min(16,Math.floor(435/n),155/Math.max(txt.length,1))}" font-weight="700">${esc(txt)}</text>`;
+ }
+ return `<div class="wheel"><svg viewBox="0 0 320 320" id="disc" aria-label="Roulette des élèves présents"><circle cx="160" cy="160" r="155" fill="#cfe89e"/>${w}</svg><b>${list.length}<small>${list.length===1?'présent':'présents'}</small></b></div>`
+}
+function hero(){return `<div class="hero"><div><div class="kicker">1MCVA &nbsp; / &nbsp; Vente &nbsp; • &nbsp; 55 min</div><h1>Le Défi des experts<br><em>en merchandising</em></h1></div>${band}</div>`}
+function welcome(){
+ return `${hero()}<div class="cols landing"><article><div class="kicker">Élèves</div><h2>Votre équipe a un code ?</h2><p>Ouvrez votre dossier pour observer le magasin, écouter son ambiance et préparer votre recommandation.</p>${btn('enter','Accéder aux missions','primary','arrow')}</article><article><div class="kicker">Enseignant</div><h2>Préparer le tirage</h2><p>Importez les prénoms de la classe ou essayez la séance avec 16 participants numérotés.</p><div class="row">${btn('roster','Charger ma classe','primary','team')}${btn('demo','Essayer')}</div></article></div>${overview()}`
+}
+function overview(){return `<div class="row flow">${phases.map(([p,t])=>`<div><b>${t} min</b> ${p}</div>`).join('')}</div>`}
+function setup(){
+ let n=total(),k=groups(),choices='';
+ for(let i=Math.ceil(n/4);i<=Math.floor(n/2)&&i<=20&&i>0;i++)choices+=`<option value="${i}" ${k===i?'selected':''}>${i} équipe${i>1?'s':''}</option>`;
+ let sel=indices();
+ return hero()+`<div class="cols setup"><article><div class="row spread"><h2>Qui est présent ?</h2>${projected?'':btn('roster','Liste','subtle','edit')}</div>
+ <div class="row spread bar"><div class="seg">${['','P1','P2'].map(g=>btn('grp:'+g,g||'Classe entière',S.group===g?'sel':'')).join('')}</div>${btn('all',sel.length&&n===sel.length?'Tout décocher':'Tout cocher','link')}</div>
+ <div class="names">${sel.map(i=>btn('att:'+i,esc(S.rows[i][0]),S.att.includes(i)?'yes':'',S.att.includes(i)?'check':'',`aria-pressed="${S.att.includes(i)}"`)).join('')||'<p>Aucun prénom dans ce groupe. Ouvre la liste pour compléter les affectations.</p>'}</div>
+ <div class="hint">${n} sur ${sel.length} • Clique sur un prénom pour changer sa présence.</div></article>
+ <article class="lot"><div class="row spread"><h2>Tirage au sort</h2><span class="badge">${k} équipe${k!==1?'s':''}</span></div>
+ <div class="wheelzone">${wheel()}<div><label for="count">Nombre d’équipes</label><select id="count" ${!k?'disabled':''}>${choices||'<option>Choisir</option>'}</select><label>Taille souhaitée</label><div class="seg">${[2,3,4].map(t=>btn('size:'+t,''+t,!S.count&&t===S.size?'sel':'')).join('')}</div>
+ <p class="hint">${k?repart(n,k):'Coche au moins deux élèves.'}</p></div></div>
+ ${btn('spin','Lancer la roulette','primary block','spin',k?'':'disabled')}</article></div>`
+}
+function roster(){
+ const rows=S.rows.map(r=>r.join(';')).join('\n');
+ modal('Liste de classe',`<p>Un prénom par ligne, suivi si besoin de son groupe. Exemple « Camille;P2 ». De 2 à 40 élèves. Utilise une initiale pour distinguer les homonymes.</p><input type="file" id="file" accept=".csv,.txt"><textarea id="list" rows="9" spellcheck="false" placeholder="Camille;P2&#10;Alex;P1">${esc(rows)}</textarea><div id="issue" role="alert"></div><div class="row spread">${btn('eraseList','Vider le champ','link')}${btn('saveList','Utiliser cette liste','primary','check')}</div>`)
+}
+function parse(txt){
+ const a=txt.replace(/\uFEFF/g,'').trim().split(/\r?\n/).filter(t=>t.trim()).map(t=>t.split(/[,;\t]/).map(s=>s.trim().replace(/^"|"$/g,'').trim()));
+ if(a[0]?.some(t=>/^pr[ée]nom$/i.test(t)))a.shift();
+ const rows=a.map(r=>{if(/^\d+$/.test(r[0])&&r[1])r.shift();return [r[0],(r[1]||'').toUpperCase()]});
+ if(rows.length<2||rows.length>40)throw Error('La liste doit contenir entre 2 et 40 élèves.');
+ if(rows.some(([p,g])=>!p||p.length>36||!['P1','P2',''].includes(g)))throw Error('Vérifie les colonnes prénom et groupe (P1, P2 ou vide).');
+ if(new Set(rows.map(([p])=>p.toLowerCase())).size!==rows.length)throw Error('Deux prénoms sont identiques. Ajoute une initiale pour les distinguer.');
+ return rows
+}
+function init(rows,group=''){S=fresh(rows);S.group=group;S.att=indices();view='stage';mode='board';pick=current=0;closeBox();render()}
+function qrBox(){return `<button class="qr" data-a="qr"><img src="${qr}" alt="QR code des missions"><span>Accès équipes</span></button>`}
+function title(label,t,actions=''){return `<div class="row spread title"><div><div class="kicker">${label}</div><h2>${t}</h2></div><div class="row">${actions}</div></div>`}
+function board(){
+ const k=S.teams.length;
+ return title(repart(total(),k)+' • '+total()+' élèves','À chaque équipe sa mission',btn('again','Refaire le tirage','subtle','spin')+btn('next',S.stage<2?'Présenter la mission':'Reprendre la séance','primary','arrow'))+`<div class="boards"><div class="cards ${k>8?'compact':''}">${S.teams.map((team,i)=>{
+ const t=task(i);return `<button data-a="detail:${i}" class="teamcard">${photo(t.shop)}<section><div class="row spread"><strong>Équipe ${i+1}</strong><b class="code">${t.code}</b></div><h3>${t.shop[0]}</h3><span>${names(i)}</span></section></button>`}).join('')}</div>
+ <aside>${qrBox()}<p>Scannez et choisissez le code de votre équipe.</p>${btn('printM','Fiches','subtle','print')}</aside></div>`
+}
+function line(t,i){return `<div class="line"><b>${two(i+1)}</b><div><h3>${t[1]}</h3><p>${t[2]}</p></div></div>`}
+function teamNav(){return `<div class="row teamnav">${S.teams.map((g,i)=>btn('detail:'+i,'Éq. '+(i+1)+' · '+task(i).code,view==='detail'&&pick===i?'sel':'')).join('')}</div>`}
+function slide(){
+ let k=S.stage;
+ if(!k)return ready()?board():setup();
+ if(k===5)return oral();
+ if(k===6)return finish();
+ const page=[
+ [],['Votre mission de conseil','Une enseigne veut améliorer l’expérience en magasin. À partir de sa scène de vente et du témoignage client, défendez une seule modification devant sa direction.','Chaque équipe prépare une réponse orale. Chacun prend la parole.','Distinguez ce que vous voyez, ce que vous supposez et ce que vous conseillez.'],
+ ['Le diagnostic du magasin','Décrivez la scène avant de l’interpréter. Faites écouter l’extrait à votre équipe.'],
+ ['Du détail à la décision','Un effet reste une hypothèse. Ce qui attire un client peut en gêner un autre.'],
+ ['Un oral à plusieurs voix','Vous disposez de '+mm(allotted(0))+' environ par équipe, passage de relais compris. Gardez les dernières secondes pour conclure.']
+ ][k];
+ let content=k===1?`<div class="line"><b>01</b><div><h3>Du constat à l’action</h3><p>${page[2]}</p></div></div><div class="line"><b>02</b><div><h3>Une parole partagée</h3><p>${page[3]}</p></div></div>`:k===2?line(prompts[0],0)+line(prompts[1],1):k===3?line(prompts[2],2)+line(prompts[3],3):line(prompts[4],4)+`<blockquote>« Nous observons… Cela pourrait inciter ce client à… Nous recommandons donc… »</blockquote>`;
+ return title('Étape '+(k+1)+' sur 7 • '+phases[k][1]+' min',page[0],btn('board','Voir les équipes','','team')+btn('next',phases[k+1][0],'primary','arrow'))+`<div class="cols lesson"><article><p class="lead">${page[1]}</p>${content}<div class="row">${btn('rubric','Voir le barème','','grid')}${btn('lex','Mots du métier','','book')}</div></article><aside>${qrBox()}<p>Scannez, puis touchez votre code.</p></aside></div>`+teamNav()
+}
+function scene(t){
+ const s=t.shop;
+ return `<article class="scene"><button class="pic" data-a="zoom:${t.code}">${photo(s)}<span>${ico('expand')} Agrandir</span></button>
+ <div class="sound"><div><h3>${s[0]} • ${s[3]}</h3><small>Extrait créé pour la séance</small></div><audio aria-label="Ambiance de ${s[0]}" controls preload="none" src="${media(s,'mp3')}"></audio></div></article>`
+}
+function brief(t){
+ return `<div class="kicker">Témoignage client • Cas simulé</div><blockquote>« ${t.client} »</blockquote><div class="kicker">Question de la direction</div><h3 class="question">${t.question}</h3>`
+}
+function dossier(t,student=false){
+ let i=pick;
+ return title(student?'Mission '+t.code+' • '+t.shop[0]:'Équipe '+(i+1)+' • '+t.code+' • '+t.shop[0],t.title,student?btn('enter','Autre mission','subtle'):btn('back','Reprendre la séance','primary'))+
+ `<div class="cols dossier">${scene(t)}<article>${student?'':`<h3 class="teamnames">${names(i)}</h3>`}${brief(t)}<div class="row">${btn('lex','Lexique','','book')}${btn('rubric','Grille sur 20','','grid')}</div></article></div>`+(student?worksheet(t):teamNav())
+}
+function worksheet(t){
+ return `<article class="sheet"><div class="row spread"><div><div class="kicker">Travail d’équipe</div><h2>Votre trame pour l’oral</h2></div>${btn('print','Imprimer','subtle','print')}</div><p>Notez des mots-clés. Distinguez les faits et vos hypothèses. Les réponses restent sur cet appareil, sans envoi à l’enseignant. Téléchargez-les avant de quitter la page.</p>
+ ${prompts.map((p,j)=>line(p,j)+`<textarea rows="3" data-answer="${t.code}-${j}" aria-label="${p[0]}" placeholder="Vos notes…">${esc(readAnswer(t.code+'-'+j))}</textarea>`).join('')}
+ <div class="row spread">${btn('clearAnswer:'+t.code,'Effacer mes réponses','link')}${btn('write:'+t.code,'Télécharger mes notes','primary')}</div></article>`
+}
+function readAnswer(k){try{return localStorage.getItem('defi.carnet.'+k)||''}catch{return ''}}
+function landing(){
+ return `<div class="intro"><div class="kicker">Le Défi des experts en merchandising</div><h1>Quel est votre code ?</h1><p>Choisissez le code affiché au tableau pour ouvrir votre dossier.</p></div>
+ <div class="catalog">${shops.map(s=>`<article>${photo(s)}<section><h2>${s[0]}</h2><div class="row">${tasks.filter(t=>t.shop===s).map(t=>btn('student:'+t.code,t.code,'codebtn')).join('')}</div></section></article>`).join('')}</div>`
+}
+function oral(){
+ let i=S.oral,t=task(i);
+ return title('Passage '+(i+1)+' sur '+S.teams.length+' • '+t.shop[0]+' • '+t.code,'Équipe '+(i+1)+' · '+t.title,btn('tick',S.end?'Pause':left()?'Démarrer':'Relancer','primary',S.end?'pause':'play','id="goOral"')+btn('next',i<S.teams.length-1?'Équipe suivante':'Bilan','','arrow'))+
+ `<div class="cols dossier">${scene(t)}<article><h2 class="teamnames">${names(i)}</h2><h3 class="question">${t.question}</h3><p>Donnez vos preuves, expliquez l’effet possible sur le client et défendez votre solution.</p><div class="row">${btn('rubric','Grille sur 20','','grid')}${!projected?btn('auto',autoNext?'Enchaînement automatique':'Passages manuels',autoNext?'sel':'subtle'):''}</div></article></div><div class="row teamnav">${S.teams.map((g,j)=>btn('oral:'+j,(j+1)+' · '+mm(allotted(j)),i===j?'sel':'')).join('')}</div>`
+}
+function finish(){
+ let t=task(pick);
+ return title('Mise en commun • '+t.shop[0],'Quelle décision retenir ?',btn('new','Nouvelle séance','subtle','reset'))+teamNav()+`<div class="cols dossier">${scene(t)}<article><h3>Équipe ${pick+1} · ${t.title}</h3><p>${t.question}</p><details class="correction" id="solution"><summary>Afficher une piste de correction</summary><p>${t.shop[5]}</p><p><strong>Une action possible. </strong>${t.key}</p></details><p class="hint">D’autres solutions sont recevables si elles s’appuient sur des indices précis.</p></article></div>`
+}
+function rubric(){
+ let rows=criteria.map(([n,v,c],i)=>`<tr class="r${i}"><th>${n}</th><td>${c}</td><td>${i===7?'+':''}${v}</td></tr>`).join('');
+ return title('1MCVA • Grille d’évaluation de la séance','Les critères de réussite',btn('print','Imprimer','subtle','print')+btn('back','Retour','primary'))+
+ `<article class="rubric"><div class="row legend"><strong>Équipe /10</strong><strong>Élève /10</strong><strong>Bonus individuel +3</strong></div><table><thead><tr><th>Critère</th><th>Ce que l’on évalue</th><th>Points</th></tr></thead><tbody>${rows}</tbody></table><div class="hint">Une hésitation isolée ne coûte aucun point. Un même écart de langage compte une seule fois, dans le registre.</div><div class="anchor">Compétence visée • Rendre l’unité commerciale attractive et fonctionnelle. <a href="https://www.francecompetences.fr/recherche/RNCP/38399/" target="_blank" rel="noopener noreferrer">Bac pro MCV, option A, bloc 4 ↗</a></div><div class="writein"><p>Équipe ____________________ &nbsp; Élève ____________________ &nbsp; Mission ______</p><p>Équipe ____ /10 &nbsp; Individuel ____ /10 &nbsp; Tenue +____ &nbsp; Note finale ____ /20</p><p>Un point fort _______________________________________________________</p><p>Un axe de progrès _________________________________________________</p></div></article>`
+}
+function correction(){return `<div class="lex">${terms.map(t=>`<div><h3>${t[0]}</h3><p>${t[1]}</p></div>`).join('')}</div>`}
+function grade(i,id){
+ const arr=criteria.map((_,j)=>(j<3?S.common[i]:S.marks[id])?.[j]);
+ const done=arr.every(Number.isFinite),sum=arr.slice(0,7).reduce((a,c)=>a+(c||0),0);
+ return {arr,done,sum,score:done?Math.min(20,sum+arr[7]):null}
+}
+function selectScore(i,id,j){
+ const [title,max,hint]=criteria[j],a=j<3?S.common[i]:S.marks[id],v=a?.[j],opt=j===7?[0,1.5,3]:Array.from({length:max+1},(_,x)=>x);
+ return `<select title="${esc(hint)}" aria-label="${esc((j<3?'Équipe '+(i+1):S.rows[id][0])+' • '+title)}" data-score="${i}:${id}:${j}" class="${Number.isFinite(v)?'set':''}"><option value="">...</option>${opt.map(x=>`<option value="${x}" ${v===x?'selected':''}>${j===7?'+':''}${num(x)}</option>`).join('')}</select>`
+}
+function scoreRow(i,id){
+ const g=grade(i,id);
+ return `<tr><th>${esc(S.rows[id][0])}</th>${[3,4,5,6,7].map(j=>`<td>${selectScore(i,id,j)}</td>`).join('')}<td id="mark${id}">${scoreText(g)}</td></tr>
+ <tr><td colspan="7"><input class="feedback" aria-label="Retour pour ${esc(S.rows[id][0])}" placeholder="Retour individuel ou exemple de vocabulaire entendu…" data-id="${id}" value="${esc(S.feedback[id])}"></td></tr>`
+}
+function scoreText(g){return g.done?`<b>${num(g.score)}/20</b>`:'À finir'}
+function gradebook(i){
+ current=i;const t=task(i);
+ modal('Évaluation individuelle',`${S.stage===5?'<div class="row monitor"><strong id="monitor"></strong>'+btn('monitor','Démarrer','primary','','id="playOral"')+(S.oral<S.teams.length-1?btn('forward','Passage suivant','','arrow'):'')+'</div>':''}<div class="row spread"><select id="groupGrade">${S.teams.map((e,j)=>`<option value="${j}" ${i===j?'selected':''}>Équipe ${j+1} • ${task(j).shop[0]} • ${task(j).code}</option>`).join('')}</select><div class="row">${btn('summary','Bilan de classe','subtle')+btn('csv','Exporter CSV','primary')}</div></div>
+ <p>${t.question}</p><div class="common row">${[0,1,2].map(j=>`<label>${criteria[j][0]} /${criteria[j][1]} ${selectScore(i,-1,j)}</label>`).join('')}</div>
+ <div class="scroll"><table class="scores"><thead><tr><th>Élève</th><th>Oral /3</th><th>Langue /3</th><th>Coop. /2</th><th>Attitude /2</th><th>Tenue +3</th><th>Note</th></tr></thead><tbody>${unit(i).people.map(id=>scoreRow(i,id)).join('')}</tbody></table></div>
+ <div class="hint">${criteria[4][2]}<br>${criteria[7][2]} Toute case « ... » laisse la note en attente.</div><details><summary>Repères d’évaluation</summary>${criteria.slice(0,7).map(c=>'<p><b>'+c[0]+'. </b>'+c[2]+'</p>').join('')}</details>
+ <div class="row spread">${btn('grade:'+Math.max(i-1,0),'Précédente','subtle','',i?'':'disabled')}${btn('close','Refermer')}${btn(i<S.teams.length-1?'grade:'+(i+1):'summary',i<S.teams.length-1?'Suivante':'Bilan','primary','arrow')}</div>`,true);clock()
+}
+function results(){
+ return S.teams.flatMap((e,i)=>e.people.map(id=>({i,id,name:S.rows[id][0],...grade(i,id)}))).sort((a,b)=>a.name.localeCompare(b.name,'fr'))
+}
+function summary(){
+ let a=results(),done=a.filter(r=>r.done);
+ modal('Bilan individuel',`<div class="row spread"><h3>${done.length} / ${a.length} notes complètes</h3>${btn('csv','Exporter le CSV','primary')}</div><p>${done.length?'Moyenne des notes complètes '+num((done.reduce((s,r)=>s+r.score,0)/done.length).toFixed(2))+'/20. ':''}Les notes incomplètes restent en attente.</p>
+ <div class="scroll"><table><thead><tr><th>Élève</th><th>Passage</th><th>Base /20</th><th>Tenue</th><th>Note /20</th><th>Retour</th></tr></thead><tbody>${a.map(r=>`<tr><th>${esc(r.name)}</th><td>${btn('grade:'+r.i,'Éq. '+(r.i+1),'link')}</td><td>${r.arr.slice(0,7).every(Number.isFinite)?r.sum:'...'}</td><td>${Number.isFinite(r.arr[7])?'+'+num(r.arr[7]):'...'}</td><td>${scoreText(r)}</td><td>${esc(S.feedback[r.id])}</td></tr>`).join('')}</tbody></table></div>`,true)
+}
+function saveFile(filename,data,type){
+ const a=document.createElement('a');a.href=URL.createObjectURL(new Blob([data],{type}));a.download=filename;a.click();setTimeout(()=>URL.revokeObjectURL(a.href),3000)
+}
+function csv(){
+ const lines=[['Prénom','Groupe','Équipe','Mission','Enseigne',...criteria.map(([c,n])=>c+' /'+n),'Note /20','État','Retour'],...results().map(r=>[r.name,S.rows[r.id][1],r.i+1,task(r.i).code,task(r.i).shop[0],...r.arr,r.score,r.done?'Complète':'En attente',S.feedback[r.id]])];
+ const field=v=>{let s=typeof v==='number'?num(v):String(v??'');if(/^\s*[=+@-]/.test(s))s="'"+s;return '"'+s.replaceAll('"','""')+'"'};
+ saveFile('Defi-1MCVA-notes.csv','\uFEFF'+lines.map(l=>l.map(field).join(';')).join('\r\n'),'text/csv;charset=utf-8')
+}
+let previous='stage';
+function printMissions(){
+ return btn('back','Retour','subtle')+btn('print','Imprimer','primary','print')+S.teams.map((e,i)=>{const t=task(i);return `<article class="paper"><div class="row spread"><h2>Équipe ${i+1} • ${t.shop[0]} • ${t.code}</h2><b>${names(i)}</b></div><h3>${t.title}</h3><div class="papergrid">${photo(t.shop)}<div>${brief(t)}<p>Ambiance sonore proposée • ${t.shop[3]}</p></div></div>${prompts.map((p,j)=>line(p,j)).join('')}<div class="row spread"><b>Oral • ${mm(allotted(i))} • Chacun prend la parole</b>${qrBox()}</div></article>`}).join('')
+}
+function render(){
+ if(projected&&$('#dialog').open)closeBox();
+ if(projected){if(!S.rows.length){$('#main').innerHTML='En attente de la séance…';return}}
+ else if(!learner){persist();cast()}
+ let student=learner||mode==='student',stage=mode==='board'&&!student,top='';
+ if(!projected){
+ top=btn('rubric','Grille /20',view==='rubric'?'sel':'subtle','grid')+btn('lex','Lexique','subtle','book');
+ if(stage)top+=tool('qr','Accès aux missions','qr','subtle')+tool('project','Ouvrir la projection sans notes','screen','subtle')+(ready()?btn('private','Évaluer','dark','lock'):'');
+ }
+ $('#head').innerHTML=logo+`<div class="row tools">${top}${tool('full','Plein écran','expand','subtle')}</div>`;
+ $('#steps').innerHTML=!stage?'':`<div class="strip"><nav>${phases.map(([p,t],i)=>btn('step:'+i,`<span>${i+1}</span>${p}`,S.stage===i?'active':'','',(!ready()&&i)?'disabled':'')).join('')}</nav>${timer()}</div>`;
+ let m=view==='rubric'?rubric():student?(tasks.find(t=>t.code===location.hash.slice(1))?dossier(tasks.find(t=>t.code===location.hash.slice(1)),true):landing()):mode==='welcome'?welcome():view==='board'?board():view==='printM'?printMissions():view==='detail'?dossier(task(pick)):slide();
+ $('#main').innerHTML=m;
+ if(ready()&&!projected&&view==='stage'&&S.stage===5&&document.querySelector('#monitor'))clock();
+ $('#foot').innerHTML=projected?'':`<div class="row">${stage?btn('info','Mode d’emploi','link')+btn('new','Nouvelle séance','link'):(!learner?btn('home','Accueil','link'):'')}<a target="_blank" rel="noopener noreferrer" href="https://azconsultingpro.github.io/1mcva-omnicanal/atelier-des-ambiances/#etape-11">Atelier des ambiances ↗</a></div><span>${!storeOK?'Stockage indisponible. Pense à exporter.':stage?'Sauvegarde locale • Cet appareil uniquement':'1MCVA • Facteurs d’ambiance'}</span>`;
+ clock();
+}
+function draw(){
+ if(total()<2||spin)return;spin=true;
+ let arr=teams(),w=$('#disc'),delay=matchMedia('(prefers-reduced-motion: reduce)').matches?80:2450;
+ if(w){w.style.transition='transform '+delay+'ms cubic-bezier(.15,.65,.18,1)';w.style.transform='rotate('+(1440+random(360))+'deg)';w.closest('.lot').querySelector('.block').textContent='Répartition en cours…'}
+ if(win&&!win.closed)win.postMessage({tag:'defi-spin'},location.protocol=='file:'?'*':location.origin);
+ setTimeout(()=>{S.teams=arr;spin=false;go(1);view='board';render()},delay)
+}
+function teacher(){
+ if(!ready()||projected||learner)return;
+ if(win&&!win.closed){gradebook(S.stage===5?S.oral:Math.min(current,S.teams.length-1));return}
+ modal('Avant d’afficher les notes',`<p>Les évaluations vont apparaître sur cet écran. Coupe la projection ou utilise un bureau étendu et déplace la fenêtre « Projection » sur le tableau.</p><div class="row">${btn('project','Ouvrir la projection','','screen')}${btn('teacher','Mon écran est privé','primary','lock')}</div>`)
+}
+function route(code){closeBox();if(location.hash==='#'+code){view='stage';render()}else location.hash=code}
+window.addEventListener('hashchange',()=>{if(projected)return;if(learner&&!/^#(equipe|[A-D][1-5])$/.test(location.hash)||!learner&&location.hash){location.reload();return}view='stage';render();scrollTo(0,0)});
+window.addEventListener('message',e=>{if(projected&&e.source===opener&&e.data?.tag==='defi-spin'&&$('#disc')){$('#disc').style.transition='transform 2.4s ease-out';$('#disc').style.transform='rotate(1560deg)'}});
+function rosterReset(force=false){
+ if(!force&&ready()){
+ confirmAct('Nouvelle séance','Cette action efface le tirage et les évaluations de la séance sur cet appareil. Exporte les notes avant de continuer.','fresh','Réinitialiser');return
+ }
+ let r=S.rows;S=fresh(r);autoNext=false;mode=r.length?'board':'welcome';view='stage';pick=current=0;closeBox();render()
+}
+document.addEventListener('click',async ev=>{
+ const b=ev.target.closest('[data-a]');if(!b||spin)return;
+ const [a,arg]=b.dataset.a.split(':'),i=Number(arg),t=tasks.find(t=>t.code===arg);
+ if(a==='full'){try{if(document.fullscreenElement)await document.exitFullscreen();else await document.documentElement.requestFullscreen()}catch{say('Le plein écran est indisponible dans cette fenêtre.')}return}
+ if(projected){if(a==='zoom')modal(t.shop[0],`<div class="zoom">${photo(t.shop)}</div>`,true);if(a==='close')closeBox();return}
+ switch(a){
+ case 'close':closeBox();return;
+ case 'home':mode=S.rows.length?'board':'welcome';view='stage';break;
+ case 'enter':route('equipe');return;
+ case 'student':route(arg);return;
+ case 'print':document.querySelectorAll('textarea').forEach(t=>{t.style.height='auto';t.style.height=t.scrollHeight+6+'px'});window.print();return;
+ case 'printM':view='printM';break;
+ case 'info':modal('Une séance de 55 minutes',overview()+`<p>Choisis P1, P2 ou la classe entière. Décoche les absents, règle le nombre d’équipes et lance le tirage. Les équipes comptent de 2 à 4 élèves.</p><p>Le bouton de lecture lance le temps de l’étape affichée. Choisis une étape pour l’afficher. La flèche circulaire rétablit la durée prévue. Les 15 minutes d’oral sont partagées entre les équipes, transitions comprises.</p><p>En bureau étendu, place la deuxième fenêtre sur le tableau. La première sert à saisir les notes. Ne duplique pas l’écran pendant la saisie.</p><p>Les notes restent dans ce navigateur. Exporte le CSV, puis utilise « Nouvelle séance » pour les effacer. En ligne, « Retirer la liste » supprime aussi les prénoms de cet appareil.</p><div class="row">${btn('project','Ouvrir la projection','','screen')}${btn('forget','Retirer la liste','subtle')}</div>`);return;
+ case 'forget':confirmAct('Retirer les données locales','La liste, les équipes et les notes de cette séance seront effacées du navigateur. Les prénoms inclus dans le fichier privé restent dans le fichier.','wipe','Effacer');return;
+ case 'wipe':try{localStorage.removeItem(disk)}catch{}S=fresh([]);rosterReset(true);if(win&&!win.closed)win.close();return;
+ case 'roster':if(!ready())roster();return;
+ case 'eraseList':$('#list').value='';return;
+ case 'saveList':try{init(parse($('#list').value))}catch(e){$('#issue').textContent=e.message}return;
+ case 'demo':init(Array.from({length:16},(_,i)=>['Élève '+two(i+1),i<8?'P1':'P2']));return;
+ case 'grp':S.group=arg;S.att=indices();S.count=0;break;
+ case 'att':S.att=S.att.includes(i)?S.att.filter(x=>x!==i):[...S.att,i];break;
+ case 'all':S.att=total()===indices().length?[]:indices();break;
+ case 'size':S.size=i;S.count=0;break;
+ case 'spin':draw();return;
+ case 'again':confirmAct('Revenir à l’appel','Les équipes et les éventuelles notes de ce tirage seront effacées. Les présences seront conservées.','editAtt','Revenir à l’appel');return;
+ case 'editAtt':closeBox();S.teams=[];S.marks={};S.common={};S.feedback={};current=0;go(0);return;
+ case 'new':rosterReset();return;
+ case 'fresh':rosterReset(true);return;
+ case 'step':if(i===S.stage){view='stage';render()}else go(i);return;
+ case 'next':if(view==='board'&&S.stage>=1){view='stage';break}if(S.stage===5&&S.oral+1<S.teams.length)go(5,S.oral+1);else go(Math.min(6,S.stage+1));return;
+ case 'board':view='board';break;
+ case 'detail':pick=i;view=S.stage===6&&view!=='board'?'stage':'detail';break;
+ case 'oral':go(5,i);return;
+ case 'auto':autoNext=!autoNext;break;
+ case 'forward':if(S.stage===5&&S.oral<S.teams.length-1){go(5,S.oral+1);gradebook(S.oral)}return;
+ case 'monitor':
+ case 'tick':if(S.end){S.elapsed=budget()-left();S.end=0}else{if(!left())S.elapsed=0;S.end=Date.now()+left()*1000}break;
+ case 'reset':S.elapsed=S.end=S.timeAdj=0;break;
+ case 'more':S.timeAdj+=60;if(S.end)S.end+=60000;break;
+ case 'rubric':if(view!=='rubric'){previous=view;view='rubric'}else view=previous;break;
+ case 'back':view=view==='rubric'?previous:view==='printM'?'board':'stage';break;
+ case 'lex':modal('Les mots du métier',correction(),true);return;
+ case 'zoom':modal(t.shop[0]+' • '+t.shop[2],`<div class="zoom">${photo(t.shop)}</div>`,true);return;
+ case 'qr':modal('Accès aux missions',`<div class="center"><img class="bigqr" src="${qr}" alt="Accès équipes"><p>Scannez ce code et choisissez le numéro de votre mission.</p><a href="${url}#equipe" rel="noopener" target="_blank">${url}#equipe</a><p>${btn('copy','Copier le lien')}</p></div>`);return;
+ case 'copy':try{await navigator.clipboard.writeText(url+'#equipe');b.textContent='Lien copié'}catch{b.textContent='Sélectionne le lien ci-dessus'}return;
+ case 'project':closeBox();if(win&&!win.closed){win.focus();cast();return}win=window.open(location.href.split('#')[0]+'#projection','defi_'+Date.now(),'popup,width=1280,height=800');if(!win)say('Autorise la deuxième fenêtre de projection.');else say('Déplace la fenêtre de projection sur le tableau en bureau étendu.');return;
+ case 'private':teacher();return;
+ case 'teacher':gradebook(S.stage===5?S.oral:current);return;
+ case 'grade':gradebook(i);return;
+ case 'summary':summary();return;
+ case 'csv':csv();return;
+ case 'clearAnswer':confirmAct('Effacer les réponses','Seules les notes de cette mission seront supprimées.','clear:'+arg,'Effacer');return;
+ case 'clear':prompts.forEach((p,j)=>{try{localStorage.removeItem('defi.carnet.'+arg+'-'+j)}catch{}});closeBox();break;
+ case 'write':saveFile('Mission-'+arg+'.txt',t.shop[0]+' • '+t.title+'\n'+t.question+'\n\n'+prompts.map((p,j)=>p[1]+'\n'+$('[data-answer="'+arg+'-'+j+'"]').value).join('\n\n'),'text/plain;charset=utf-8');return
+ }
+ render();
+ if(!['grp','size','att','all','tick','reset','more','auto'].includes(a))scrollTo(0,0)
+});
+document.addEventListener('change',async e=>{
+ const el=e.target;if(projected)return;
+ if(el.id==='file'&&el.files[0]){let text=await el.files[0].text();if($('#list'))$('#list').value=text;return}
+ if(el.id==='count'){S.count=+el.value;render()}
+ if(el.id==='groupGrade')gradebook(+el.value);
+ if(el.dataset.score){
+ let [i,id,j]=el.dataset.score.split(':').map(Number),obj=j<3?S.common:S.marks,k=j<3?i:id;
+ obj[k]??={};if(el.value==='')delete obj[k][j];else obj[k][j]=+el.value;
+ el.classList.toggle('set',el.value!=='');
+ for(let p of unit(i).people)$('#mark'+p).innerHTML=scoreText(grade(i,p));
+ persist()
+ }
+});
+document.addEventListener('input',e=>{
+ let el=e.target;if(projected)return;
+ if(el.dataset.id!=null){S.feedback[el.dataset.id]=el.value;persist()}
+ if(el.dataset.answer){try{localStorage.setItem('defi.carnet.'+el.dataset.answer,el.value)}catch{say('Stockage local indisponible. Télécharge tes réponses.')}}
+});
+document.addEventListener('toggle',e=>{if(e.target.id==='solution'&&!projected&&win&&!win.closed)win.postMessage({tag:'defi-answer',open:e.target.open},location.protocol=='file:'?'*':location.origin)},true);
+window.addEventListener('message',e=>{if(projected&&e.source===opener&&e.data?.tag==='defi-answer'&&$('#solution'))$('#solution').open=e.data.open});
+if(projected){document.title='Projection • Le Défi des experts';document.body.classList.add('projected');opener.postMessage({tag:'defi-ready'},location.protocol=='file:'?'*':location.origin)}
+else render();
+
+</script></body></html>
